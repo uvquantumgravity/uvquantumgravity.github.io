@@ -30,7 +30,7 @@ h1, h2, h3 { line-height: 1.2; color: var(--oscuro); }
 .centrado { text-align: center; }
 
 /* Cabecera */
-.cabecera { background: var(--oscuro); position: sticky; top: 0; z-index: 10; }
+.cabecera { background: rgba(27, 27, 31, .76); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 10; }
 .cabecera__fila { display: flex; align-items: center; justify-content: space-between; min-height: 68px; }
 .marca { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 900; font-size: 1.45rem; letter-spacing: .04em; }
 .menu { display: flex; gap: 4px; }
