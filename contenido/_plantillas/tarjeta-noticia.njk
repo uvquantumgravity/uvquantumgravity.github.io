@@ -1,0 +1,8 @@
+<a class="tarjeta tarjeta--noticia" href="{{ n.url }}">
+  {% if n.data.imagen %}<img src="{{ n.data.imagen }}" alt="" loading="lazy">{% else %}<div class="tarjeta__sinimagen"></div>{% endif %}
+  <div class="tarjeta__cuerpo">
+    <p class="etiqueta">{{ n.date | fecha }}{% if n.data.categoria %} · {{ n.data.categoria }}{% endif %}</p>
+    <h3>{{ n.data.title }}</h3>
+    <p>{{ n.data.resumen or (n.content | resumen(160)) }}</p>
+  </div>
+</a>

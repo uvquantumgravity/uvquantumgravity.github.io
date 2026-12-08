@@ -1,0 +1,151 @@
+# Configuración del editor visual Pages CMS (https://app.pagescms.org).
+# Define los formularios que ven las personas que editan la web.
+media:
+  input: contenido/imagenes
+  output: /imagenes
+
+content:
+  - name: noticias
+    label: Noticias
+    type: collection
+    path: contenido/noticias
+    filename: "{year}-{month}-{day}-{primary}.md"
+    exclude: [noticias.11tydata.json]
+    view:
+      fields: [title, date, categoria]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Título, type: string, required: true }
+      - { name: date, label: Fecha, type: date, required: true }
+      - name: categoria
+        label: Categoría
+        type: select
+        options:
+          values: [Workshop, Seminario, Papers, Premios, Divulgación, Grupo]
+      - { name: destacada, label: "¿Destacar en la portada?", type: boolean, default: false }
+      - { name: imagen, label: Imagen, type: image }
+      - { name: resumen, label: "Resumen corto (opcional; si se deja vacío se usa el principio del texto)", type: text }
+      - { name: borrador, label: "Borrador (no se publica todavía)", type: boolean, default: false }
+      - { name: body, label: Texto, type: rich-text }
+
+  - name: miembros
+    label: Miembros
+    type: collection
+    path: contenido/miembros
+    filename: "{primary}.md"
+    exclude: [miembros.11tydata.json]
+    view:
+      fields: [nombre, categoria, orden]
+      primary: nombre
+      sort: [orden, nombre]
+    fields:
+      - { name: nombre, label: Nombre completo, type: string, required: true }
+      - name: categoria
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - { value: permanente, label: Personal permanente }
+            - { value: doctorado, label: Personal en formación (doctorado) }
+            - { value: postdoc, label: Postdocs y visitantes }
+            - { value: externo, label: Miembros de otras instituciones }
+            - { value: anterior, label: Miembros anteriores }
+      - { name: cargo, label: "Cargo (p. ej. Profesor Titular)", type: string }
+      - { name: institucion, label: Institución, type: string }
+      - { name: foto, label: Foto (cuadrada), type: image }
+      - { name: email, label: Email, type: string }
+      - { name: inspire, label: Enlace a INSPIRE, type: string }
+      - { name: orcid, label: Enlace a ORCID, type: string }
+      - { name: scholar, label: Enlace a Google Scholar, type: string }
+      - { name: web, label: Web personal, type: string }
+      - { name: orden, label: "Orden dentro de su categoría (1 = primero)", type: number }
+      - { name: body, label: Biografía, type: rich-text }
+
+  - name: investigacion
+    label: Líneas de investigación
+    type: collection
+    path: contenido/investigacion
+    filename: "{primary}.md"
+    exclude: [investigacion.11tydata.json]
+    view:
+      fields: [title, orden]
+      primary: title
+      sort: [orden]
+    fields:
+      - { name: title, label: Título, type: string, required: true }
+      - { name: subtitulo, label: Subtítulo, type: string }
+      - { name: imagen, label: Imagen, type: image }
+      - { name: orden, label: Orden, type: number }
+      - { name: body, label: Texto, type: rich-text }
+
+  - name: paginas
+    label: Páginas (Sobre nosotros, Contacto...)
+    type: collection
+    path: contenido/paginas
+    filename: "{primary}.md"
+    exclude: [paginas.11tydata.json]
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - { name: title, label: Título, type: string, required: true }
+      - { name: subtitulo, label: Subtítulo, type: string }
+      - { name: imagen, label: Imagen, type: image }
+      - { name: body, label: Texto, type: rich-text }
+
+  - name: sitio
+    label: Ajustes generales (portada, menú, contacto, redes)
+    type: file
+    path: contenido/_datos/sitio.yml
+    fields:
+      - { name: nombre, label: Nombre del grupo, type: string }
+      - { name: lema, label: Lema, type: string }
+      - { name: descripcion, label: Descripción (para Google), type: text }
+      - name: portada
+        label: Portada
+        type: object
+        fields:
+          - { name: titulo, label: Título grande, type: string }
+          - { name: subtitulo, label: Subtítulo, type: text }
+          - { name: imagen, label: Imagen de fondo, type: image }
+      - name: menu
+        label: Menú
+        type: object
+        list: true
+        fields:
+          - { name: texto, label: Texto, type: string }
+          - { name: enlace, label: Enlace, type: string }
+      - name: contacto
+        label: Contacto
+        type: object
+        fields:
+          - { name: direccion, label: Dirección, type: string }
+          - { name: ciudad, label: Código postal y ciudad, type: string }
+          - { name: telefono, label: Teléfono, type: string }
+          - { name: email, label: Email, type: string }
+      - name: redes
+        label: Redes sociales
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: enlace, label: Enlace, type: string }
+      - name: instituciones
+        label: Instituciones (pie de página)
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: enlace, label: Enlace, type: string }
+      - name: categorias
+        label: Nombres de las categorías de miembros
+        type: object
+        fields:
+          - { name: permanente, label: permanente, type: string }
+          - { name: doctorado, label: doctorado, type: string }
+          - { name: postdoc, label: postdoc, type: string }
+          - { name: externo, label: externo, type: string }
+          - { name: anterior, label: anterior, type: string }

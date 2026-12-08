@@ -1,0 +1,58 @@
+---
+permalink: /
+---
+{% set destacadas = [] %}
+{% for n in collections.noticias %}{% if n.data.destacada %}{% set destacadas = (destacadas.push(n), destacadas) %}{% endif %}{% endfor %}
+
+<section class="portada" style="--fondo: url('{{ sitio.portada.imagen | url }}')">
+  <div class="contenedor">
+    <p class="etiqueta etiqueta--clara">{{ sitio.lema }}</p>
+    <h1>{{ sitio.portada.titulo }}</h1>
+    <p class="portada__sub">{{ sitio.portada.subtitulo }}</p>
+    <p><a class="boton" href="{{ '/sobre-nosotros/' }}">Conócenos</a>
+       <a class="boton boton--contorno" href="{{ '/investigacion/' }}">Nuestra investigación</a></p>
+  </div>
+</section>
+
+{% if destacadas.length %}
+<section class="contenedor seccion">
+  <h2 class="seccion__titulo">Destacado</h2>
+  <div class="destacadas">
+    {% for n in destacadas | primeros(2) %}
+    <a class="destacada" href="{{ n.url }}">
+      {% if n.data.imagen %}<img src="{{ n.data.imagen }}" alt="">{% endif %}
+      <div>
+        <p class="etiqueta">{{ n.date | fecha }}</p>
+        <h3>{{ n.data.title }}</h3>
+        <p>{{ n.data.resumen or (n.content | resumen(200)) }}</p>
+        <span class="mas">Saber más →</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="franja">
+  <div class="contenedor seccion">
+    <h2 class="seccion__titulo">Líneas de investigación</h2>
+    <div class="rejilla rejilla--3">
+      {% for l in collections.lineas %}
+      <a class="tarjeta tarjeta--linea" href="{{ l.url }}">
+        <h3>{{ l.data.title }}</h3>
+        <p>{{ l.data.subtitulo }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="contenedor seccion">
+  <h2 class="seccion__titulo">Últimas noticias</h2>
+  <div class="rejilla rejilla--3">
+    {% for n in collections.noticias | primeros(6) %}
+      {% include "tarjeta-noticia.njk" %}
+    {% endfor %}
+  </div>
+  <p class="centrado"><a class="boton" href="{{ '/noticias/' }}">Todas las noticias</a></p>
+</section>

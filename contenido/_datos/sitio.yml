@@ -1,0 +1,65 @@
+# ─────────────────────────────────────────────────────────────
+#  DATOS GENERALES DE LA WEB
+#  Edita el texto que hay después de los dos puntos.
+#  Si el texto tiene dos puntos ":" dentro, ponlo entre comillas.
+# ─────────────────────────────────────────────────────────────
+
+nombre: UV-QG
+lema: Aspectos clásicos y cuánticos de la gravitación
+descripcion: Grupo de investigación en gravitación, agujeros negros, cosmología y ondas gravitacionales de la Universitat de València e IFIC (UV-CSIC).
+
+# Texto grande de la portada
+portada:
+  titulo: Agujeros negros, cosmología y gravedad cuántica
+  subtitulo: Estudiamos los aspectos clásicos y cuánticos de la gravitación, desde el universo primitivo hasta el laboratorio.
+  imagen: /imagenes/portada.svg
+
+# Menú superior (el orden de esta lista es el orden del menú)
+menu:
+  - texto: Inicio
+    enlace: /
+  - texto: Sobre nosotros
+    enlace: /sobre-nosotros/
+  - texto: Investigación
+    enlace: /investigacion/
+  - texto: Noticias
+    enlace: /noticias/
+  - texto: Miembros
+    enlace: /miembros/
+  - texto: Contacto
+    enlace: /contacto/
+
+contacto:
+  direccion: "C/ Dr. Moliner, 50 (Bloque D, Piso 4º)"
+  ciudad: 46100 Burjassot, València
+  telefono: "(+34) 96 354 43 49"
+  email: gonzalo.olmo@uv.es
+
+redes:
+  - nombre: YouTube
+    enlace: https://www.youtube.com/channel/UCjBgXWH3EjWnQlSYVsYs3MA
+  - nombre: X / Twitter
+    enlace: https://twitter.com/ModifiedGravity
+  - nombre: Instagram
+    enlace: https://www.instagram.com/uv_qg/
+  - nombre: Facebook
+    enlace: https://www.facebook.com/UV-QG-104699941568303
+
+instituciones:
+  - nombre: Departamento de Física Teórica
+    enlace: https://www.uv.es/fisteo
+  - nombre: IFIC
+    enlace: https://webific.ific.uv.es/web/
+  - nombre: Universitat de València
+    enlace: https://www.uv.es/
+  - nombre: CSIC
+    enlace: https://www.csic.es/
+
+# Nombres de las categorías de miembros (y su orden en la página de Miembros).
+# En la ficha de cada persona, "categoria" debe ser una de las claves de la izquierda.
+categorias:
+  permanente: Personal permanente
+  doctorado: Personal en formación (doctorado)
+  postdoc: Postdocs y visitantes
+  externo: Miembros de otras instituciones
+  anterior: Miembros anteriores

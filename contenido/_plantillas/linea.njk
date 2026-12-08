@@ -1,0 +1,15 @@
+---
+layout: base.njk
+---
+<section class="titular">
+  <div class="contenedor contenedor--estrecho">
+    <p class="etiqueta"><a href="{{ '/investigacion/' }}">Investigación</a></p>
+    <h1>{{ title }}</h1>
+    {% if subtitulo %}<p class="titular__sub">{{ subtitulo }}</p>{% endif %}
+  </div>
+</section>
+<article class="contenedor contenedor--estrecho texto">
+  {% if imagen %}<img class="imagen-principal" src="{{ imagen }}" alt="">{% endif %}
+  {{ content | safe }}
+  <p class="volver"><a href="{{ '/investigacion/' }}">← Todas las líneas de investigación</a></p>
+</article>

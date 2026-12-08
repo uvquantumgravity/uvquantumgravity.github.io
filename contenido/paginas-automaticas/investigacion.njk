@@ -1,0 +1,22 @@
+---
+title: Investigación
+permalink: /investigacion/
+---
+<section class="titular">
+  <div class="contenedor">
+    <h1>Investigación</h1>
+    <p class="titular__sub">Aspectos clásicos y cuánticos de la gravitación.</p>
+  </div>
+</section>
+<section class="contenedor seccion">
+  <div class="rejilla rejilla--2">
+    {% for l in collections.lineas %}
+    <a class="tarjeta tarjeta--linea tarjeta--grande" href="{{ l.url }}">
+      <h3>{{ l.data.title }}</h3>
+      <p class="tarjeta__lema">{{ l.data.subtitulo }}</p>
+      <p>{{ l.content | resumen(230) }}</p>
+      <span class="mas">Leer más →</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>

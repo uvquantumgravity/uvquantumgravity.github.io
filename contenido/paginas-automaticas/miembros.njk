@@ -1,0 +1,29 @@
+---
+title: Miembros
+permalink: /miembros/
+---
+<section class="titular">
+  <div class="contenedor">
+    <h1>Miembros</h1>
+    <p class="titular__sub">Las personas que forman UV-QG.</p>
+  </div>
+</section>
+<section class="contenedor seccion">
+  {% for clave, nombreCategoria in sitio.categorias %}
+    {% set gente = collections.miembros | deCategoria(clave) %}
+    {% if gente.length %}
+    <h2 class="seccion__titulo">{{ nombreCategoria }}</h2>
+    <div class="rejilla rejilla--personas">
+      {% for m in gente %}
+      <a class="persona" href="{{ m.url }}">
+        {% if m.data.foto %}<img src="{{ m.data.foto }}" alt="" loading="lazy">
+        {% else %}<div class="persona__iniciales">{{ m.data.nombre | iniciales }}</div>{% endif %}
+        <strong>{{ m.data.nombre }}</strong>
+        {% if m.data.cargo %}<span>{{ m.data.cargo }}</span>{% endif %}
+        {% if m.data.institucion and clave != "permanente" and clave != "doctorado" %}<span>{{ m.data.institucion }}</span>{% endif %}
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+  {% endfor %}
+</section>

@@ -1,0 +1,17 @@
+---
+title: Noticias
+permalink: /noticias/
+---
+<section class="titular">
+  <div class="contenedor">
+    <h1>Noticias</h1>
+    <p class="titular__sub">Workshops, seminarios, artículos y novedades del grupo.</p>
+  </div>
+</section>
+<section class="contenedor seccion">
+  <div class="rejilla rejilla--3">
+    {% for n in collections.noticias %}
+      {% include "tarjeta-noticia.njk" %}
+    {% endfor %}
+  </div>
+</section>

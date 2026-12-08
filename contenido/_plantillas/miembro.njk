@@ -1,0 +1,25 @@
+---
+layout: base.njk
+---
+<section class="titular">
+  <div class="contenedor contenedor--estrecho ficha">
+    {% if foto %}<img class="ficha__foto" src="{{ foto }}" alt="{{ nombre }}">
+    {% else %}<div class="ficha__foto ficha__foto--vacia">{{ nombre | iniciales }}</div>{% endif %}
+    <div>
+      <p class="etiqueta">{{ sitio.categorias[categoria] }}</p>
+      <h1>{{ nombre }}</h1>
+      {% if cargo %}<p class="titular__sub">{{ cargo }}{% if institucion %} · {{ institucion }}{% endif %}</p>{% endif %}
+      <p class="ficha__enlaces">
+        {% if email %}<a href="mailto:{{ email }}">Email</a>{% endif %}
+        {% if inspire %}<a href="{{ inspire }}" target="_blank" rel="noopener">INSPIRE</a>{% endif %}
+        {% if orcid %}<a href="{{ orcid }}" target="_blank" rel="noopener">ORCID</a>{% endif %}
+        {% if scholar %}<a href="{{ scholar }}" target="_blank" rel="noopener">Google Scholar</a>{% endif %}
+        {% if web %}<a href="{{ web }}" target="_blank" rel="noopener">Web personal</a>{% endif %}
+      </p>
+    </div>
+  </div>
+</section>
+<article class="contenedor contenedor--estrecho texto">
+  {{ content | safe }}
+  <p class="volver"><a href="{{ '/miembros/' }}">← Todos los miembros</a></p>
+</article>

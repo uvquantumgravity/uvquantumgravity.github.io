@@ -1,0 +1,14 @@
+---
+layout: base.njk
+---
+<section class="titular">
+  <div class="contenedor contenedor--estrecho">
+    <p class="etiqueta">{{ page.date | fecha }}{% if categoria %} · {{ categoria }}{% endif %}</p>
+    <h1>{{ title }}</h1>
+  </div>
+</section>
+<article class="contenedor contenedor--estrecho texto">
+  {% if imagen %}<img class="imagen-principal" src="{{ imagen }}" alt="">{% endif %}
+  {{ content | safe }}
+  <p class="volver"><a href="{{ '/noticias/' }}">← Todas las noticias</a></p>
+</article>
