@@ -1,5 +1,5 @@
 ---
-title: i-COOP Workshop on Compact Objects, Cosmology, and Metric-Affine Gravity
+title: "i-COOP Workshop on Compact Objects, Cosmology, and Metric-Affine Gravity"
 date: 2025-09-03
 categoria: Workshop
 destacada: true

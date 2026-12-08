@@ -11,14 +11,14 @@ scholar: ""
 orden: 24
 ---
 
-Mi investigación actual se centra en aprender y tal.
+My current research focuses on learning and stuff.
 
-## Actividad investigadora
-Estoy realizando mis estudios de doctorado en la Universidad de Valencia bajo la supervisión de un tipo ahí.
+## Research activity
+I am pursuing my doctoral studies at the University of Valencia under the supervision of some guy.
 
-He realizado diversas estancias de investigació breves y eso.
+I have carried out several short research stays and so on.
 
-Mis publicaciones hasta el momento son las siguientes:
+My publications so far are the following:
 
 - [Comment on “Einstein-Gauss-Bonnet Gravity in Four-Dim](https://doi.org/10.1103/PhysRevLett.125.149002) J. Arrechea, A. Delhom and A. Jiménez-Cano **Phys.Rev.Lett. 125 (2020) 14, 149002** DOI: [10.1103/PhysRevLett.125.149002](https://doi.org/10.1103/PhysRevLett.125.149002)
 - [Metric-affine bumblebee gravity: quantum aspects](https://arxiv.org/abs/2010.06391) A. Delhom, J. R. Nascimento, G. J. Olmo, A. Yu. Petrov and P. J. Porfírio **e-Print: [2010.06391](https://arxiv.org/abs/2010.06391)** DOI:
@@ -36,8 +36,8 @@ Mis publicaciones hasta el momento son las siguientes:
 - [Ghosts in metric-affine higher order curvature gravity](https://doi.org/10.1140/epjc/s10052-019-7149-x) J. Beltrán Jiménez and A. Delhom **Eur.Phys.J.C 80 (2019) 8, 656** DOI: [10.1140/epjc/s10052-019-7149-x](https://doi.org/10.1140/epjc/s10052-019-7149-x)
 - [Observable traces of non-metricity: new constraints on metric-affine gravity](https://doi.org/10.1016/j.physletb.2018.03.002) A. Delhom, G. J. Olmo and M. Ronco **Phys.Lett.B 780 (2018) 294-299** DOI: [10.1016/j.physletb.2018.03.002](https://doi.org/10.1016/j.physletb.2018.03.002)
 
-Listado completo de mis publicaciones:
+Complete list of my publications:
 
-- En [INSPIRE](https://inspirehep.net/authors/1663914?ui-citation-summary=true)
-- En [Google Scholar](https://inspirehep.net/authors/1663914?ui-citation-summary=true)
-- En [ORCID](https://orcid.org/0000-0002-3497-3455)
+- On [INSPIRE](https://inspirehep.net/authors/1663914?ui-citation-summary=true)
+- On [Google Scholar](https://inspirehep.net/authors/1663914?ui-citation-summary=true)
+- On [ORCID](https://orcid.org/0000-0002-3497-3455)

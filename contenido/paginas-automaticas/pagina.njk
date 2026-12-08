@@ -1,0 +1,21 @@
+---
+pagination: { data: collections.paginas, size: 1, alias: e }
+permalink: "{{ e.url }}"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ e.lang }}"
+  title: "{{ e | campo('title') }}"
+---
+{%- set sub = e | campo("subtitulo") -%}
+{%- set img = e | campo("imagen") -%}
+<section class="titular">
+  <div class="contenedor">
+    <h1>{{ title }}</h1>
+    {% if sub %}<p class="titular__sub">{{ sub }}</p>{% endif %}
+  </div>
+</section>
+<article class="contenedor contenedor--estrecho texto">
+  {% include "aviso-traduccion.njk" %}
+  {% if img %}<img class="imagen-principal" src="{{ img }}" alt="">{% endif %}
+  {{ e | cuerpo | safe }}
+</article>

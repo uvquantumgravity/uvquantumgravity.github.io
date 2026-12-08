@@ -1,7 +1,6 @@
 ---
-title: Supergravedad, supergeometría y deformaciones cuánticas
-subtitulo: El lado matemático del universo
-orden: 4
+title: "Supergravedad, supergeometría y deformaciones cuánticas"
+subtitulo: "El lado matemático del universo"
 ---
 
 ## Sobre la supergravedad y las supergeometrías

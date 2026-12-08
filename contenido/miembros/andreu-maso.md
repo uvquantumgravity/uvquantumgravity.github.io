@@ -1,7 +1,7 @@
 ---
 nombre: "Andreu S. Masó Ferrando"
 categoria: doctorado
-cargo: "Estudiante de doctorado"
+cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/andreu-maso.jpg"
 email: ""
@@ -11,12 +11,12 @@ scholar: ""
 orden: 7
 ---
 
-A día de hoy mi interés reside en el estudio de objetos compactos, ondas gravitacionales y teorías de gravedad modificada más allá de la Relatividad General. En concreto busco las huellas que estas teorías pueden dejar sobre las propiedades y comportamiento de objetos compactos así como en su emisión de ondas gravitacionales en escenarios específicos. En concreto, trabajo en el estudio de estrellas de bosones en teorías f(R) y Eddington-inspired-Born-Infeld.
+At present my interest lies in the study of compact objects, gravitational waves and modified theories of gravity beyond General Relativity. Specifically, I look for the imprints that these theories may leave on the properties and behaviour of compact objects, as well as on their emission of gravitational waves in specific scenarios. In particular, I work on the study of boson stars in f(R) and Eddington-inspired-Born-Infeld theories.
 
-## Actividad investigadora
-Curso mis estudios de doctorado con un contrato de Formación de Personal Investigador (FPI) bajo la supervisión del profesor [Gonzalo J. Olmo](/miembros/gonzalo-j-olmo/). Realicé mis estudios de grado en la Universitat de València, mismo sitio donde hice el máster de Física Avanzada en la especialidad de Astrofísica.
+## Research activity
+I am pursuing my PhD with a Formación de Personal Investigador (FPI) contract under the supervision of Professor [Gonzalo J. Olmo](/members/gonzalo-j-olmo/). I did my Bachelor's studies at the Universitat de València, the same place where I did the Master's in Advanced Physics, specializing in Astrophysics.
 
-También soy miembro de la colaboración [FunFiCO RISE project](https://funficorise.wixsite.com/funficorise) que involucra tanto la Universitat de València como otras universidades de diferentes países como Portugal, Reino Unido, Brasil y México.
+I am also a member of the [FunFiCO RISE project](https://funficorise.wixsite.com/funficorise) collaboration, which involves the Universitat de València as well as other universities in different countries such as Portugal, the United Kingdom, Brazil and Mexico.
 
-## Actividad docente
-Actualmente imparto la parte de trabajos tutelados de la asignatura de **Oscilaciones y Ondas.**
+## Teaching activity
+I currently teach the supervised assignments part of the course **Oscillations and Waves.**

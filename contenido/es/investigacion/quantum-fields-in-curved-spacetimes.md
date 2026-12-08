@@ -1,7 +1,6 @@
 ---
-title: Campos cuánticos en espacios curvos
-subtitulo: La interfase entre gravedad y teoría cuántica
-orden: 2
+title: "Campos cuánticos en espacios curvos"
+subtitulo: "La interfase entre gravedad y teoría cuántica"
 ---
 
 La década de los sesenta fue especialmente fructífera en física fundamental. El descubrimiento del mecanismo de Higgs condujo a la formulación de la teoría electrodébil, dando lugar, una década después, al establecimiento del Modelo Estándar de las partículas elementales.

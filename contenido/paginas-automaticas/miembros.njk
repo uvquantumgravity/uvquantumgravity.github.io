@@ -1,26 +1,32 @@
 ---
-title: Miembros
-permalink: /miembros/
+pagination: { data: idiomas, size: 1, alias: lang }
+permalink: "{{ '/es' if lang == 'es' }}/members/"
+layout: base.njk
+eleventyComputed:
+  title: "{{ textos[lang].miembros }}"
 ---
+{%- set T = textos[lang] -%}
 <section class="titular">
   <div class="contenedor">
-    <h1>Miembros</h1>
-    <p class="titular__sub">Las personas que forman UV-QG.</p>
+    <h1>{{ title }}</h1>
+    <p class="titular__sub">{{ T.miembros_sub }}</p>
   </div>
 </section>
 <section class="contenedor seccion">
   {% for clave, nombreCategoria in sitio.categorias %}
-    {% set gente = collections.miembros | deCategoria(clave) %}
+    {% set gente = collections.miembros | deIdioma(lang) | deCategoria(clave) %}
     {% if gente.length %}
-    <h2 class="seccion__titulo">{{ nombreCategoria }}</h2>
+    <h2 class="seccion__titulo">{{ nombreCategoria | t(lang) }}</h2>
     <div class="rejilla rejilla--personas">
-      {% for m in gente %}
-      <a class="persona" href="{{ m.url }}">
-        {% if m.data.foto %}<img src="{{ m.data.foto }}" alt="" loading="lazy">
-        {% else %}<div class="persona__iniciales">{{ m.data.nombre | iniciales }}</div>{% endif %}
-        <strong>{{ m.data.nombre }}</strong>
-        {% if m.data.cargo %}<span>{{ m.data.cargo }}</span>{% endif %}
-        {% if m.data.institucion and clave != "permanente" and clave != "doctorado" %}<span>{{ m.data.institucion }}</span>{% endif %}
+      {% for e in gente %}
+      {% set d = e.item.data %}
+      <a class="persona" href="{{ e.url }}">
+        {% if d.foto %}<img src="{{ d.foto }}" alt="" loading="lazy">
+        {% else %}<div class="persona__iniciales">{{ d.nombre | iniciales }}</div>{% endif %}
+        <strong>{{ d.nombre }}</strong>
+        {% set cargo = e | campo("cargo") %}
+        {% if cargo %}<span>{{ cargo }}</span>{% endif %}
+        {% if d.institucion and clave != "permanente" and clave != "doctorado" %}<span>{{ e | campo("institucion") }}</span>{% endif %}
       </a>
       {% endfor %}
     </div>

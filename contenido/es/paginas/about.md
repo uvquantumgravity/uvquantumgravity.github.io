@@ -1,6 +1,6 @@
 ---
-title: Sobre nosotros
-subtitulo: Nuestro proyecto
+title: "Sobre nosotros"
+subtitulo: "Nuestro proyecto"
 ---
 
 Nos dedicamos al estudio de aspectos clásicos y cuánticos en gravitación: **agujeros negros, cosmología, ondas gravitacionales y más allá**. Nuestras actividades son posibles gracias al apoyo económico del proyecto PROMETEO/2020/079 (GVA) y del proyecto FIS2017-84440-C2-1-P (MINECO/FEDER, EU), entre otros.
@@ -15,4 +15,4 @@ Para progresar en la comprensión del mundo que nos rodea es pues necesario expl
 
 Es por ello que este proyecto combina los esfuerzos de un grupo consolidado de expertos con habilidades y fortalezas complementarias que desde una perspectiva interdisciplinar persiguen objetivos comunes. Nuestra propuesta científica cubre una amplia variedad temática, que se extiende desde la interfase entre gravedad y campos cuánticos en escenarios cosmológicos y de agujero negro, hasta aspectos observacionales de cosmología, astrofísica estelar y objetos compactos, pasando por modelos análogos de agujeros negros en materia condensada, supersimetría, geometría generalizada y aspectos de lógica cuántica, entre otros.
 
-[Conoce a los miembros del grupo →](/miembros/)
+[Conoce a los miembros del grupo →](/members/)

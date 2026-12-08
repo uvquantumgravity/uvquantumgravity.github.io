@@ -1,5 +1,5 @@
 ---
-title: i-COOP Workshop on Compact Objects and Metric-Affine Gravity
+title: "i-COOP Workshop on Compact Objects and Metric-Affine Gravity"
 date: 2024-05-27
 categoria: Workshop
 imagen: "/imagenes/noticias/icoop-workshop-compact-objects.jpg"

@@ -1,16 +1,20 @@
 ---
-title: Noticias
-permalink: /noticias/
+pagination: { data: idiomas, size: 1, alias: lang }
+permalink: "{{ '/es' if lang == 'es' }}/news/"
+layout: base.njk
+eleventyComputed:
+  title: "{{ 'Noticias' if lang == 'es' else 'News' }}"
 ---
+{%- set T = textos[lang] -%}
 <section class="titular">
   <div class="contenedor">
-    <h1>Noticias</h1>
-    <p class="titular__sub">Workshops, seminarios, artículos y novedades del grupo.</p>
+    <h1>{{ title }}</h1>
+    <p class="titular__sub">{{ T.noticias_sub }}</p>
   </div>
 </section>
 <section class="contenedor seccion">
   <div class="rejilla rejilla--3">
-    {% for n in collections.noticias %}
+    {% for e in collections.noticias | deIdioma(lang) %}
       {% include "tarjeta-noticia.njk" %}
     {% endfor %}
   </div>

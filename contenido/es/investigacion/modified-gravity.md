@@ -1,7 +1,6 @@
 ---
-title: Gravedad modificada
-subtitulo: Mirando al universo con otra perspectiva
-orden: 1
+title: "Gravedad modificada"
+subtitulo: "Mirando al universo con otra perspectiva"
 ---
 
 ## Una mirada más allá de Einstein

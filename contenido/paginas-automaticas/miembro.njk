@@ -1,0 +1,35 @@
+---
+pagination: { data: collections.miembros, size: 1, alias: e }
+permalink: "{{ e.url }}"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ e.lang }}"
+  title: "{{ e.item.data.nombre }}"
+---
+{%- set T = textos[e.lang] -%}
+{%- set d = e.item.data -%}
+{%- set cargo = e | campo("cargo") -%}
+{%- set inst = e | campo("institucion") -%}
+<section class="titular">
+  <div class="contenedor contenedor--estrecho ficha">
+    {% if d.foto %}<img class="ficha__foto" src="{{ d.foto }}" alt="{{ d.nombre }}">
+    {% else %}<div class="ficha__foto ficha__foto--vacia">{{ d.nombre | iniciales }}</div>{% endif %}
+    <div>
+      <p class="etiqueta">{{ sitio.categorias[d.categoria] | t(e.lang) }}</p>
+      <h1>{{ d.nombre }}</h1>
+      {% if cargo %}<p class="titular__sub">{{ cargo }}{% if inst %} · {{ inst }}{% endif %}</p>{% endif %}
+      <p class="ficha__enlaces">
+        {% if d.email %}<a href="mailto:{{ d.email }}">Email</a>{% endif %}
+        {% if d.inspire %}<a href="{{ d.inspire }}" target="_blank" rel="noopener">INSPIRE</a>{% endif %}
+        {% if d.orcid %}<a href="{{ d.orcid }}" target="_blank" rel="noopener">ORCID</a>{% endif %}
+        {% if d.scholar %}<a href="{{ d.scholar }}" target="_blank" rel="noopener">Google Scholar</a>{% endif %}
+        {% if d.web %}<a href="{{ d.web }}" target="_blank" rel="noopener">Web</a>{% endif %}
+      </p>
+    </div>
+  </div>
+</section>
+<article class="contenedor contenedor--estrecho texto">
+  {% include "aviso-traduccion.njk" %}
+  {{ e | cuerpo | safe }}
+  <p class="volver"><a href="/members/">{{ T.volver_miembros }}</a></p>
+</article>

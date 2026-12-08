@@ -1,7 +1,6 @@
 ---
-title: Ondas gravitacionales
-subtitulo: Murmullos y tsunamis en el universo
-orden: 5
+title: "Ondas gravitacionales"
+subtitulo: "Murmullos y tsunamis en el universo"
 ---
 
 Recordaremos el año 2016 por dos cosas: por Bob Dylan, que no quería recoger su premio Nobel, y por el anuncio de la existencia de ondas gravitacionales. Obviamente, para otras personas quizás ocurrieran eventos más destacados, pero a nosotros déjennos la joya de aquel 11 de febrero, cuando nos dijeron que dos agujeros negros se habían fusionado y nosotros habíamos escuchado por primera vez su canto del cisne. Desde entonces, el Universo se ha convertido en un lugar muy ruidoso y aquel canto aislado se ha convertido más bien en un parloteo entre amigos. Bueno, unos amigos que no conocemos desde hace mucho, pero a los cuales iremos acostumbrándonos.

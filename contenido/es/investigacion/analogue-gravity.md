@@ -1,7 +1,6 @@
 ---
-title: Modelos análogos de gravedad
-subtitulo: Agujeros negros en el laboratorio
-orden: 3
+title: "Modelos análogos de gravedad"
+subtitulo: "Agujeros negros en el laboratorio"
 ---
 
 Esta línea de investigación es de tipo interdisciplinar y combina aspectos de teoría cuántica de campos en espacios curvos, gravitación y física de la materia condensada.

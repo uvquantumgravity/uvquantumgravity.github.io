@@ -1,7 +1,7 @@
 ---
 nombre: "Gerardo Mora Pérez"
 categoria: doctorado
-cargo: "Estudiante de doctorado"
+cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/gerardo-mora.jpg"
 email: "gerardomora33@gmail.com"
@@ -10,11 +10,11 @@ orcid: ""
 orden: 8
 ---
 
-Mi campo de investigación consiste principalmente en el estudio de teorías de gravedad modificada y soluciones con rotación, en especial, la gravedad de Born-Infeld en 3+1 y 2 +1 dimensiones en el formalismo de Palatini, así como sus posibles aplicaciones en otros campos de la física, como la materia condensada o la correspondencia AdS/CFT
+My research field mainly consists of the study of modified theories of gravity and rotating solutions, in particular Born-Infeld gravity in 3+1 and 2+1 dimensions in the Palatini formalism, as well as its possible applications in other fields of physics, such as condensed matter or the AdS/CFT correspondence.
 
-## Actividad investigadora
-Actualmente estoy realizando mis estudios de doctorado en la Universidad de Valencia bajo la supervisión del profesor [Gonzalo J. Olmo](/miembros/gonzalo-j-olmo/). Hice mis estudios de licenciatura en la Universidad de Valencia (1991-1997), donde también realice el Master en Física Avanzada (2014-2015).
+## Research activity
+I am currently carrying out my doctoral studies at the University of Valencia under the supervision of Professor [Gonzalo J. Olmo](/members/gonzalo-j-olmo/). I did my undergraduate studies (Licenciatura) at the University of Valencia (1991-1997), where I also completed the Master's in Advanced Physics (2014-2015).
 
-Mis publicaciones hasta el momento son las siguientes:
+My publications so far are the following:
 
 - [Rotating black holes in Eddington-inspired Born-Infeld gravity: an exact solution](https://doi.org/10.1088/1475-7516/2020/07/058) Merce Guerrero, Gerardo Mora-Perez,, Gonzalo J. Olmo, Emanuele Orazi, and Diego Rubiera-Garcia JCAP 07 (2020) 058 • e-Print: [2006.00761](https://arxiv.org/abs/2006.00761) [gr-qc] DOI: [10.1088/1475-7516/2020/07/058](https://doi.org/10.1088/1475-7516/2020/07/058)

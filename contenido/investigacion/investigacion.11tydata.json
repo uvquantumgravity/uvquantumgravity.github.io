@@ -1,1 +1,1 @@
-{ "layout": "linea.njk", "permalink": "/investigacion/{{ page.fileSlug }}/" }
+{ "permalink": false }

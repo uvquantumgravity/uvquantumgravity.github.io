@@ -1,7 +1,7 @@
 ---
 nombre: "Alessandro Fabbri"
 categoria: permanente
-cargo: "Profesor Titular de Universidad"
+cargo: "Associate Professor"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/alessandro-fabbri.jpg"
 email: "afabbri@ific.uv.es"
@@ -10,18 +10,18 @@ orcid: "https://orcid.org/0000-0003-2340-9338"
 orden: 1
 ---
 
-Mis intereses de investigación se focalizan en el studio de los efectos cuánticos en los espacio-tiempos curvos, en particular en los agujeros negros.
+My research interests focus on the study of quantum effects in curved spacetimes, in particular in black holes.
 
-## Actividad investigadora
-Soy Profesor Titular en el Departamento de Física Teórica de la UV. Me he licenciado en la Università di Bologna con una tesi di laurea sobre la estructura interna de los agujeros negros e hice mi doctorado en la SISSA de Trieste con una tesis sobre la evaporación de los agujeros negros en teorías bidimensionales de gravedad. Hice post-docs en la Université de Paris VI, Stanford University, Università di Bologna y estuve contratado como investigador Ramón y Cajál en el IFIC(CSIC) de Valencia y en el Centro Fermi en Roma.
+## Research activity
+I am an Associate Professor in the Department of Theoretical Physics of the UV. I graduated from the Università di Bologna with a tesi di laurea on the internal structure of black holes, and I did my PhD at SISSA in Trieste with a thesis on black hole evaporation in two-dimensional theories of gravity. I held postdoctoral positions at the Université de Paris VI, Stanford University and the Università di Bologna, and I was hired as a Ramón y Cajál researcher at IFIC (CSIC) in Valencia and at the Centro Fermi in Rome.
 
-Mi expertise es en al ámbito de la teoría semiclásica de la gravedad, radiación de Hawking y backreaction en teorías de gravedad en 2,3, y 4 dimensiones. En mi actividad de investigación he trabajado también en los modelos de braneworlds, con aplicaciones a la correspondencia AdS/CFT de la teoría de cuerdas, y en gravitación masiva. Desde hace varios años trabajo en aplicaciones interdisciplinarias de gravitación análoga en los sistemas de física de la materia condensada (en particular los condensados de Bose-Einstein (CBE)). En particular, en el 2008 juntos con colaboradores en Bologna y en Trento propusimos una manera de detectar en el laboratorio la radiación de Hawking análoga de un agujero negro acústico con medidas de correlaciones de densidad. Utilizando esta técnica, en el 2016 J. Steinhauer ha realizado la primera detección experimental del efecto Hawking cuántico en los CBE.
+My expertise lies in the semiclassical theory of gravity, Hawking radiation and backreaction in theories of gravity in 2, 3 and 4 dimensions. In my research I have also worked on braneworld models, with applications to the AdS/CFT correspondence of string theory, and on massive gravity. For several years I have been working on interdisciplinary applications of analogue gravity in condensed matter systems (in particular Bose-Einstein condensates (BECs)). In particular, in 2008, together with collaborators in Bologna and Trento, we proposed a way to detect in the laboratory the analogue Hawking radiation of an acoustic black hole through density correlation measurements. Using this technique, in 2016 J. Steinhauer achieved the first experimental detection of the quantum Hawking effect in BECs.
 
-He sido investigador responsable de proyectos nacionales/regionales de nuestro grupo y he participado en proyectos internacionales (de la UE, en Italia y en Francia). He organizado 2 workshops focalizados en mi actividad de investigación y he sido miembro del comité organizador de otros workshops/conferencias organizadas por nuestro grupo.
+I have been principal investigator of national/regional projects of our group and I have participated in international projects (EU, Italy and France). I have organized 2 workshops focused on my research activity and I have been a member of the organizing committee of other workshops/conferences organized by our group.
 
-Tengo colaboraciones internacionales en Italia, Francia, Estados Unidos, Brasil y Chile.
+I have international collaborations in Italy, France, the United States, Brazil and Chile.
 
-Publicaciónes más significativas:
+Most significant publications:
 
 - A. Fabbri and J. Navarro-Salas, Modeling Black hole evaporation, ICP/World Scientific, London (2005).
 - R. Casadio, A. Fabbri and L. Mazzacurati, New black holes in the brane-world?, Phys. Rev. D65 (2002), 084040.
@@ -36,7 +36,7 @@ Publicaciónes más significativas:
 - L.P. Euvé, S. Robertson, N. James, A. Fabbri, G. Rousseaux, Scattering of co-currentsurface waves on an analogue black holes, Phys. Rev. Lett. 124 (2020) 14, 141101.
 - A. Fabbri and R. Balbinot, Ramp-up of Hawking radiation in BEC analog black holes, Phys. Rev. Lett. 126 (2021), 111301.
 
-## Actividad docente
-Tengo experiencia docente a nivel de grado (Mecánica 2, Métodos Matemáticos de la Física y Relatividad), Master (Teoría de Campos y Efectos cuánticos en gravitación) y doctorado (Teoría de Campos avanzada).
+## Teaching activity
+I have teaching experience at the undergraduate level (Mechanics 2, Mathematical Methods of Physics and Relativity), Master's level (Field Theory and Quantum Effects in Gravitation) and doctoral level (Advanced Field Theory).
 
-He sido tutor y co-tutor de 4 estudiantes de doctorado (2 en Bologna y 2 en Valencia) y de varios estudiantes a nivel de grado y de master (en Valencia, Bologna y Paris).
+I have been supervisor and co-supervisor of 4 PhD students (2 in Bologna and 2 in Valencia) and of several undergraduate and Master's students (in Valencia, Bologna and Paris).

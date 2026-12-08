@@ -1,7 +1,6 @@
 ---
-title: Cosmología y astrofísica
-subtitulo: El lado más oscuro y bello del universo
-orden: 6
+title: "Cosmología y astrofísica"
+subtitulo: "El lado más oscuro y bello del universo"
 ---
 
 Nuestra comprensión del universo en el siglo XX experimentó un salto inimaginable para cualquier generación anterior. Aprendimos a medir a qué distancia están las estrellas y otros objetos celestes que parecían simples nubecillas y descubrimos que vivimos en una isla de estrellas, nuestra galaxia (Vía Láctea), dentro de un abismal océano plagado de múltiples archipiélagos y territorios fascinantes.

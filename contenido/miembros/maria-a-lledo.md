@@ -1,7 +1,7 @@
 ---
 nombre: "María A. Lledó"
 categoria: permanente
-cargo: "Profesora Titular"
+cargo: "Associate Professor"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/maria-a-lledo.jpg"
 email: "maria.lledo@ific.uv.es"
@@ -10,16 +10,16 @@ orcid: "https://orcid.org/0000-0001-5328-2185"
 orden: 2
 ---
 
-Investigo en la frontera entre la Física y las Matemáticas. Me interesa especialmente (aunque no exclusivamente) todo lo relacionado con la supersimetría.
+I do research at the frontier between Physics and Mathematics. I am especially (though not exclusively) interested in everything related to supersymmetry.
 
-## Actividad investigadora
-Actualmente soy Profesora Titular del Departament de Física Teòrica, Universitat de València. Hice mi doctorado en la Universidad Simón Bolívar (Venezuela) sobre teorías de cuerdas bosónicas. Luego hice post-doctorados en la University of California, Los Angeles (EEUU) y en el Politecnico di Torino - INFN (Italia).
+## Research activity
+I am currently an Associate Professor in the Departament de Física Teòrica, Universitat de València. I did my PhD at the Universidad Simón Bolívar (Venezuela) on bosonic string theories. I then held postdoctoral positions at the University of California, Los Angeles (USA) and at the Politecnico di Torino - INFN (Italy).
 
-Investigo en la frontera entre la Física y las Matemáticas. Me interesa especialmente (aunque no exclusivamente) todo lo relacionado con la supersimetría. La supersimetría es una simetría que relaciona bosones con fermiones. A parte de las propiedades curativas de las teorías supersimétricas sobre los problemas que aquejan a las teorías de campos, hay una cuestión fundamental que es el mayor motivo de mi interés por la supersimetría. En el Universo existen partículas bosónicas y fermiónicas. Esto se traduce en la existencia de un super espacio que tiene coordenadas pares (bosónicas) y coordenadas impares (fermiónicas). Estas coordenadas describen una supervariedad, y en una supervariedad las transformaciones de coordenadas mezclan de manera natural ambos tipos de variables. Tendría que haber una regla de selección muy fuerte para que las transformaciones estuvieran limitadas a coordenadas pares con coordenadas pares e impares con impares. Así pues, si bien no se ha comprobado experimentalmente ninguna teoría supersimétrica tampoco se ha encontrado razón alguna para esta regla de selección que prohibiría la mezcla de coordenadas bosónicas y fermiónicas.
+I do research at the frontier between Physics and Mathematics. I am especially (though not exclusively) interested in everything related to supersymmetry. Supersymmetry is a symmetry that relates bosons to fermions. Apart from the curative properties of supersymmetric theories regarding the problems that afflict field theories, there is a fundamental question that is the main reason for my interest in supersymmetry. In the Universe there exist bosonic and fermionic particles. This translates into the existence of a superspace that has even (bosonic) coordinates and odd (fermionic) coordinates. These coordinates describe a supermanifold, and in a supermanifold coordinate transformations naturally mix both types of variables. There would have to be a very strong selection rule for transformations to be restricted to even coordinates with even coordinates and odd with odd. Thus, although no supersymmetric theory has been experimentally confirmed, no reason has been found either for this selection rule that would forbid the mixing of bosonic and fermionic coordinates.
 
-La investigación en supersimetría conlleva una parte importante de teoría de grupos, geometría diferencial y geometría algebraica. En estos parámetros se mueven mis intereses de investigación.
+Research in supersymmetry involves a significant component of group theory, differential geometry and algebraic geometry. My research interests lie within these parameters.
 
-Algunas publicaciones destacadas son las siguientes:
+Some selected publications are the following:
 
 - [Some aspects of deformations of supersymmetric field theories.](https://inspirehep.net/literature/523849) S. Ferrara, M. A. Lledó **JHEP 5 n.008, 1 (2000)** DOI:[10.1088/1126-6708/2000/05/008](https://doi.org/10.1088/1126-6708/2000/05/008)
 - [Gauging of Flat Groups in Four Dimensional Supergravity](https://old.inspirehep.net/record/1790981) L. Andrianopoli, R. D'Auria, S. Ferrara, M.A. Lledó **JHEP 0207 n. 010, 1,(2002)** DOI:10.1142/S0218271820410096
@@ -29,12 +29,12 @@ Algunas publicaciones destacadas son las siguientes:
 - [The Segre embedding of quantum conformal superspace.](https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=find%20eprint%201709.03075&ui-citation-summary=true) R. Fioresi, E. Latini, M. A. Lledó, F. A. Nadal **Advances In Theoretical and Mathematical Physics, 22 n.8, 1907. USA (2019)** DOI: [10.4310/ATMP.2018.v22.n8.a4](https://dx.doi.org/10.4310/ATMP.2018.v22.n8.a4)
 - [Superfields, Nilpotent Superfields and Superschemes](https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=find%20eprint%201702.00755&ui-citation-summary=true) M. A. Lledó **Symmetry, 12 n.6, 1024. Switzerland (2020).** DOI:[10.3390/sym12061024](https://doi.org/10.3390/sym12061024)
 
-Actualmente colaboro, entre otros, con grupos en la Università di Bologna, el Politecnico di Torino y la Universidad de Valladolid.
+I currently collaborate, among others, with groups at the Università di Bologna, the Politecnico di Torino and the Universidad de Valladolid.
 
-## Actividad docente
-Tengo una vasta experiencia docente, pues he enseñado en todos los lugares donde he estado. Los cursos que he dictado más a menudo han sido Mecánica Clásica y Métodos Matemáticos para la Física, sin excluir Física Cuántica y Física General. También he dado cursos de doctorado, en particular, en Teoría de Grupos.
+## Teaching activity
+I have extensive teaching experience, as I have taught at every place I have been. The courses I have taught most often have been Classical Mechanics and Mathematical Methods for Physics, as well as Quantum Physics and General Physics. I have also taught doctoral courses, in particular in Group Theory.
 
-He dirigido cuatro Tesis Doctorales y múltiples Trabajos de Fin de Grado y Máster.
+I have supervised four PhD theses and many Bachelor's and Master's theses.
 
-## Actividad divulgativa y de inclusividad
-Participé en una red COST ([The String Theory Universe](http://www.weizmann.ac.il/stringuniverse/home)) como leader del working group dedicado a divulgación y género. En particular, en colaboración con el [Profesor Gonzalo J. Olmo](/miembros/gonzalo-j-olmo/), organizamos en Valencia el [First workshop on String Theory and Gender](https://www.uv.es/genderstring/) en julio de 2015. Este evento tuvo un gran éxito y se repitió en los años siguientes en otros lugares, hasta que se amplió a [Gender in High Energy Theory](https://genhet.web.cern.ch).
+## Outreach and inclusiveness activities
+I took part in a COST network ([The String Theory Universe](http://www.weizmann.ac.il/stringuniverse/home)) as leader of the working group devoted to outreach and gender. In particular, in collaboration with [Professor Gonzalo J. Olmo](/members/gonzalo-j-olmo/), we organized in Valencia the [First workshop on String Theory and Gender](https://www.uv.es/genderstring/) in July 2015. This event was a great success and was repeated in the following years in other places, until it was broadened into [Gender in High Energy Theory](https://genhet.web.cern.ch).

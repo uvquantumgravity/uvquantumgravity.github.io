@@ -1,5 +1,5 @@
 ---
-title: Asymmetric wormholes may cast more than one shadow
+title: "Asymmetric wormholes may cast more than one shadow"
 date: 2021-02-07
 categoria: Papers
 imagen: "/imagenes/noticias/asymmetric-wormholes-shadows.jpg"

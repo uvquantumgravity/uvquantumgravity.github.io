@@ -1,0 +1,22 @@
+---
+pagination: { data: collections.noticias, size: 1, alias: e }
+permalink: "{{ e.url }}"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ e.lang }}"
+  title: "{{ e | campo('title') }}"
+---
+{%- set T = textos[e.lang] -%}
+{%- set img = e | campo("imagen") -%}
+<section class="titular">
+  <div class="contenedor contenedor--estrecho">
+    <p class="etiqueta">{{ e.item.date | fecha(e.lang) }}{% if e.item.data.categoria %} · {{ e.item.data.categoria }}{% endif %}</p>
+    <h1>{{ title }}</h1>
+  </div>
+</section>
+<article class="contenedor contenedor--estrecho texto">
+  {% include "aviso-traduccion.njk" %}
+  {% if img %}<img class="imagen-principal" src="{{ img }}" alt="">{% endif %}
+  {{ e | cuerpo | safe }}
+  <p class="volver"><a href="/news/">{{ T.volver_noticias }}</a></p>
+</article>

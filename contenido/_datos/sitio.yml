@@ -1,33 +1,44 @@
 # ─────────────────────────────────────────────────────────────
 #  DATOS GENERALES DE LA WEB
 #  Edita el texto que hay después de los dos puntos.
+#  Donde hay "en:" y "es:", escribe la versión inglesa y la española.
 #  Si el texto tiene dos puntos ":" dentro, ponlo entre comillas.
 # ─────────────────────────────────────────────────────────────
 
 nombre: UV-QG
-lema: Aspectos clásicos y cuánticos de la gravitación
-descripcion: Grupo de investigación en gravitación, agujeros negros, cosmología y ondas gravitacionales de la Universitat de València e IFIC (UV-CSIC).
+lema:
+  en: Classical and quantum aspects of gravitation
+  es: Aspectos clásicos y cuánticos de la gravitación
+descripcion:
+  en: Research group on gravitation, black holes, cosmology and gravitational waves at the University of Valencia and IFIC (UV-CSIC).
+  es: Grupo de investigación en gravitación, agujeros negros, cosmología y ondas gravitacionales de la Universitat de València e IFIC (UV-CSIC).
 
 # Texto grande de la portada
 portada:
-  titulo: Agujeros negros, cosmología y gravedad cuántica
-  subtitulo: Estudiamos los aspectos clásicos y cuánticos de la gravitación, desde el universo primitivo hasta el laboratorio.
+  titulo:
+    en: Black holes, cosmology and quantum gravity
+    es: Agujeros negros, cosmología y gravedad cuántica
+  subtitulo:
+    en: We study the classical and quantum aspects of gravitation, from the early universe to the laboratory.
+    es: Estudiamos los aspectos clásicos y cuánticos de la gravitación, desde el universo primitivo hasta el laboratorio.
   imagen: /imagenes/portada.svg
 
-# Menú superior (el orden de esta lista es el orden del menú)
+# Menú superior (el orden de esta lista es el orden del menú).
+# Los enlaces se escriben siempre en su forma inglesa; la versión
+# española añade "/es" automáticamente.
 menu:
-  - texto: Inicio
+  - texto: { en: Home, es: Inicio }
     enlace: /
-  - texto: Sobre nosotros
-    enlace: /sobre-nosotros/
-  - texto: Investigación
-    enlace: /investigacion/
-  - texto: Noticias
-    enlace: /noticias/
-  - texto: Miembros
-    enlace: /miembros/
-  - texto: Contacto
-    enlace: /contacto/
+  - texto: { en: About us, es: Sobre nosotros }
+    enlace: /about/
+  - texto: { en: Research, es: Investigación }
+    enlace: /research/
+  - texto: { en: News, es: Noticias }
+    enlace: /news/
+  - texto: { en: Members, es: Miembros }
+    enlace: /members/
+  - texto: { en: Contact, es: Contacto }
+    enlace: /contact/
 
 contacto:
   direccion: "C/ Dr. Moliner, 50 (Bloque D, Piso 4º)"
@@ -46,20 +57,20 @@ redes:
     enlace: https://www.facebook.com/UV-QG-104699941568303
 
 instituciones:
-  - nombre: Departamento de Física Teórica
+  - nombre: { en: Department of Theoretical Physics, es: Departamento de Física Teórica }
     enlace: https://www.uv.es/fisteo
-  - nombre: IFIC
+  - nombre: { en: IFIC, es: IFIC }
     enlace: https://webific.ific.uv.es/web/
-  - nombre: Universitat de València
+  - nombre: { en: University of Valencia, es: Universitat de València }
     enlace: https://www.uv.es/
-  - nombre: CSIC
+  - nombre: { en: CSIC, es: CSIC }
     enlace: https://www.csic.es/
 
 # Nombres de las categorías de miembros (y su orden en la página de Miembros).
 # En la ficha de cada persona, "categoria" debe ser una de las claves de la izquierda.
 categorias:
-  permanente: Personal permanente
-  doctorado: Personal en formación (doctorado)
-  postdoc: Postdocs y visitantes
-  externo: Miembros de otras instituciones
-  anterior: Miembros anteriores
+  permanente: { en: Permanent staff, es: Personal permanente }
+  doctorado: { en: PhD students, es: Personal en formación (doctorado) }
+  postdoc: { en: Postdocs and visitors, es: Postdocs y visitantes }
+  externo: { en: Members from other institutions, es: Miembros de otras instituciones }
+  anterior: { en: Former members, es: Miembros anteriores }

@@ -41,7 +41,7 @@ I have maturated a very high level of pedagogical experience after lecturing aro
 
 Other short courses at the Master and PhD level have been delivered at University of Rome II - Tor Vergata on Modified Theories of Gravities (2019) and Black Holes in Supergravity (2018).
 
-## Actividades de divulgación
+## Outreach activities
 I have been member of the organizing committee of the following international conferences and workshops:
 
 - Conference and workshop [Non-Perturbative Effects in Supersymmetric Field Theories](https://www.iip.ufrn.br/eventsdetail.php?inf===QTU1kM) held at IIP-Natal, Brazil in 2018.

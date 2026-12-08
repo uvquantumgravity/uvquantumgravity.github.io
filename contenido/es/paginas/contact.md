@@ -1,6 +1,6 @@
 ---
-title: Contacto
-subtitulo: Departamento de Física Teórica, Universitat de València
+title: "Contacto"
+subtitulo: "Departamento de Física Teórica, Universitat de València"
 ---
 
 ## Dirección

@@ -1,7 +1,7 @@
 ---
 nombre: "Gonzalo Gurrea-Ysasi"
 categoria: doctorado
-cargo: "Estudiante de doctorado"
+cargo: "PhD student"
 institucion: "Universitat de València – IFIC"
 foto: ""
 email: ""

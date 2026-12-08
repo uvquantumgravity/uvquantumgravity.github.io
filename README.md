@@ -6,16 +6,20 @@ Web estática del grupo UV-QG generada con [Eleventy](https://www.11ty.dev/). To
 
 ## Estructura
 
+La web es bilingüe: **inglés** por defecto (`/`, `/members/…`) y **español** bajo `/es/`. Cada contenido tiene una ficha principal en inglés con todos los datos y, opcionalmente, una traducción con el mismo nombre de archivo en `contenido/es/` que solo lleva los textos. Sin traducción, la página española muestra el texto inglés con un aviso. En las páginas `/es/`, los enlaces internos (`/members/…`) se reescriben solos a `/es/members/…`.
+
 ```
 contenido/
-  _datos/sitio.yml        Ajustes generales: portada, menú, contacto, redes, categorías
-  noticias/*.md           Una noticia por archivo
-  miembros/*.md           Una persona por archivo
-  investigacion/*.md      Una línea de investigación por archivo
-  paginas/*.md            Sobre nosotros, Contacto (y cualquier página nueva → /nombre-archivo/)
+  _datos/sitio.yml        Ajustes generales (textos en en/es): portada, menú, contacto, redes, categorías
+  _datos/textos.yml       Textos fijos de la interfaz en cada idioma
+  noticias/*.md           Una noticia por archivo (inglés + datos)          → /news/<nombre>/
+  miembros/*.md           Una persona por archivo (inglés + datos)          → /members/<nombre>/
+  investigacion/*.md      Una línea de investigación por archivo            → /research/<nombre>/
+  paginas/*.md            About, Contact (y cualquier página nueva)         → /<nombre>/
+  es/<sección>/*.md       Traducciones al español (mismo nombre de archivo) → /es/…
   imagenes/, documentos/  Archivos que se copian tal cual
-  paginas-automaticas/    Portada y listados (se generan solos; no hace falta tocarlos)
-  _plantillas/            HTML y CSS del diseño
+  paginas-automaticas/    Plantillas que generan todas las páginas en ambos idiomas
+  _plantillas/            Diseño (HTML y CSS)
 .pages.yml                Formularios del editor visual Pages CMS
 .github/workflows/        Publicación automática en GitHub Pages
 .nvmrc                    Versión de Node usada al construir

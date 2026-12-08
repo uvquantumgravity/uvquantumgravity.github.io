@@ -1,8 +1,9 @@
-<a class="tarjeta tarjeta--noticia" href="{{ n.url }}">
-  {% if n.data.imagen %}<img src="{{ n.data.imagen }}" alt="" loading="lazy">{% else %}<div class="tarjeta__sinimagen"></div>{% endif %}
+{%- set img = e | campo("imagen") -%}
+<a class="tarjeta tarjeta--noticia" href="{{ e.url }}">
+  {% if img %}<img src="{{ img }}" alt="" loading="lazy">{% else %}<div class="tarjeta__sinimagen"></div>{% endif %}
   <div class="tarjeta__cuerpo">
-    <p class="etiqueta">{{ n.date | fecha }}{% if n.data.categoria %} · {{ n.data.categoria }}{% endif %}</p>
-    <h3>{{ n.data.title }}</h3>
-    <p>{{ n.data.resumen or (n.content | resumen(160)) }}</p>
+    <p class="etiqueta">{{ e.item.date | fecha(e.lang) }}{% if e.item.data.categoria %} · {{ e.item.data.categoria }}{% endif %}</p>
+    <h3>{{ e | campo("title") }}</h3>
+    <p>{{ (e | campo("resumen")) or (e | cuerpo | resumen(160)) }}</p>
   </div>
 </a>

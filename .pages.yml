@@ -1,12 +1,18 @@
 # Configuración del editor visual Pages CMS (https://app.pagescms.org).
 # Define los formularios que ven las personas que editan la web.
+#
+# Idiomas: cada contenido tiene su ficha principal en INGLÉS (con todos los datos:
+# fecha, foto, enlaces...) y, opcionalmente, una TRADUCCIÓN AL ESPAÑOL que solo
+# contiene los textos. La traducción se une a la ficha inglesa por el nombre de
+# archivo. Si no hay traducción, la web en español muestra el texto en inglés.
 media:
   input: contenido/imagenes
   output: /imagenes
 
 content:
+  # ───────────── NOTICIAS ─────────────
   - name: noticias
-    label: Noticias
+    label: "Noticias (inglés + datos)"
     type: collection
     path: contenido/noticias
     filename: "{year}-{month}-{day}-{primary}.md"
@@ -17,21 +23,36 @@ content:
       sort: [date, title]
       default: { sort: date, order: desc }
     fields:
-      - { name: title, label: Título, type: string, required: true }
+      - { name: title, label: Título (inglés), type: string, required: true }
       - { name: date, label: Fecha, type: date, required: true }
       - name: categoria
         label: Categoría
         type: select
         options:
-          values: [Workshop, Seminario, Papers, Premios, Divulgación, Grupo]
+          values: [Workshop, Seminar, Papers, Awards, Outreach, Group]
       - { name: destacada, label: "¿Destacar en la portada?", type: boolean, default: false }
       - { name: imagen, label: Imagen, type: image }
-      - { name: resumen, label: "Resumen corto (opcional; si se deja vacío se usa el principio del texto)", type: text }
+      - { name: resumen, label: "Resumen corto en inglés (opcional)", type: text }
       - { name: borrador, label: "Borrador (no se publica todavía)", type: boolean, default: false }
-      - { name: body, label: Texto, type: rich-text }
+      - { name: body, label: Texto (inglés), type: rich-text }
 
+  - name: noticias_es
+    label: "Noticias · traducción al español"
+    type: collection
+    path: contenido/es/noticias
+    filename: "{fields.archivo}.md"
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - { name: archivo, label: "Nombre del archivo de la noticia en inglés, sin la fecha ni .md (p. ej. seminar-by-jane-doe)", type: string }
+      - { name: title, label: Título (español), type: string, required: true }
+      - { name: resumen, label: "Resumen corto en español (opcional)", type: text }
+      - { name: body, label: Texto (español), type: rich-text }
+
+  # ───────────── MIEMBROS ─────────────
   - name: miembros
-    label: Miembros
+    label: "Miembros (inglés + datos)"
     type: collection
     path: contenido/miembros
     filename: "{primary}.md"
@@ -53,7 +74,7 @@ content:
             - { value: postdoc, label: Postdocs y visitantes }
             - { value: externo, label: Miembros de otras instituciones }
             - { value: anterior, label: Miembros anteriores }
-      - { name: cargo, label: "Cargo (p. ej. Profesor Titular)", type: string }
+      - { name: cargo, label: "Cargo en inglés (p. ej. Associate Professor, PhD student)", type: string }
       - { name: institucion, label: Institución, type: string }
       - { name: foto, label: Foto (cuadrada), type: image }
       - { name: email, label: Email, type: string }
@@ -62,10 +83,23 @@ content:
       - { name: scholar, label: Enlace a Google Scholar, type: string }
       - { name: web, label: Web personal, type: string }
       - { name: orden, label: "Orden dentro de su categoría (1 = primero)", type: number }
-      - { name: body, label: Biografía, type: rich-text }
+      - { name: body, label: Biografía (inglés), type: rich-text }
 
+  - name: miembros_es
+    label: "Miembros · traducción al español"
+    type: collection
+    path: contenido/es/miembros
+    filename: "{fields.archivo}.md"
+    view:
+      fields: [cargo]
+    fields:
+      - { name: archivo, label: "Nombre del archivo de la persona en inglés, sin .md (p. ej. maria-a-lledo)", type: string }
+      - { name: cargo, label: "Cargo en español (p. ej. Profesora Titular)", type: string }
+      - { name: body, label: Biografía (español), type: rich-text }
+
+  # ───────────── INVESTIGACIÓN ─────────────
   - name: investigacion
-    label: Líneas de investigación
+    label: "Líneas de investigación (inglés + datos)"
     type: collection
     path: contenido/investigacion
     filename: "{primary}.md"
@@ -75,14 +109,29 @@ content:
       primary: title
       sort: [orden]
     fields:
-      - { name: title, label: Título, type: string, required: true }
-      - { name: subtitulo, label: Subtítulo, type: string }
+      - { name: title, label: Título (inglés), type: string, required: true }
+      - { name: subtitulo, label: Subtítulo (inglés), type: string }
       - { name: imagen, label: Imagen, type: image }
       - { name: orden, label: Orden, type: number }
-      - { name: body, label: Texto, type: rich-text }
+      - { name: body, label: Texto (inglés), type: rich-text }
 
+  - name: investigacion_es
+    label: "Líneas de investigación · traducción al español"
+    type: collection
+    path: contenido/es/investigacion
+    filename: "{fields.archivo}.md"
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - { name: archivo, label: "Nombre del archivo de la línea en inglés, sin .md (p. ej. modified-gravity)", type: string }
+      - { name: title, label: Título (español), type: string, required: true }
+      - { name: subtitulo, label: Subtítulo (español), type: string }
+      - { name: body, label: Texto (español), type: rich-text }
+
+  # ───────────── PÁGINAS ─────────────
   - name: paginas
-    label: Páginas (Sobre nosotros, Contacto...)
+    label: "Páginas: About, Contact (inglés)"
     type: collection
     path: contenido/paginas
     filename: "{primary}.md"
@@ -91,33 +140,73 @@ content:
       fields: [title]
       primary: title
     fields:
-      - { name: title, label: Título, type: string, required: true }
-      - { name: subtitulo, label: Subtítulo, type: string }
+      - { name: title, label: Título (inglés), type: string, required: true }
+      - { name: subtitulo, label: Subtítulo (inglés), type: string }
       - { name: imagen, label: Imagen, type: image }
-      - { name: body, label: Texto, type: rich-text }
+      - { name: body, label: Texto (inglés), type: rich-text }
 
+  - name: paginas_es
+    label: "Páginas · traducción al español"
+    type: collection
+    path: contenido/es/paginas
+    filename: "{fields.archivo}.md"
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - { name: archivo, label: "Nombre del archivo de la página en inglés, sin .md (about, contact)", type: string }
+      - { name: title, label: Título (español), type: string, required: true }
+      - { name: subtitulo, label: Subtítulo (español), type: string }
+      - { name: body, label: Texto (español), type: rich-text }
+
+  # ───────────── AJUSTES GENERALES ─────────────
   - name: sitio
     label: Ajustes generales (portada, menú, contacto, redes)
     type: file
     path: contenido/_datos/sitio.yml
     fields:
       - { name: nombre, label: Nombre del grupo, type: string }
-      - { name: lema, label: Lema, type: string }
-      - { name: descripcion, label: Descripción (para Google), type: text }
+      - name: lema
+        label: Lema
+        type: object
+        fields:
+          - { name: en, label: Inglés, type: string }
+          - { name: es, label: Español, type: string }
+      - name: descripcion
+        label: Descripción (para Google)
+        type: object
+        fields:
+          - { name: en, label: Inglés, type: text }
+          - { name: es, label: Español, type: text }
       - name: portada
         label: Portada
         type: object
         fields:
-          - { name: titulo, label: Título grande, type: string }
-          - { name: subtitulo, label: Subtítulo, type: text }
+          - name: titulo
+            label: Título grande
+            type: object
+            fields:
+              - { name: en, label: Inglés, type: string }
+              - { name: es, label: Español, type: string }
+          - name: subtitulo
+            label: Subtítulo
+            type: object
+            fields:
+              - { name: en, label: Inglés, type: text }
+              - { name: es, label: Español, type: text }
           - { name: imagen, label: Imagen de fondo, type: image }
       - name: menu
         label: Menú
         type: object
         list: true
         fields:
-          - { name: texto, label: Texto, type: string }
-          - { name: enlace, label: Enlace, type: string }
+          - name: texto
+            label: Texto
+            type: object
+            fields:
+              - { name: en, label: Inglés, type: string }
+              - { name: es, label: Español, type: string }
+          - { name: enlace, label: "Enlace (forma inglesa, p. ej. /news/)", type: string }
       - name: contacto
         label: Contacto
         type: object
@@ -138,14 +227,39 @@ content:
         type: object
         list: true
         fields:
-          - { name: nombre, label: Nombre, type: string }
+          - name: nombre
+            label: Nombre
+            type: object
+            fields:
+              - { name: en, label: Inglés, type: string }
+              - { name: es, label: Español, type: string }
           - { name: enlace, label: Enlace, type: string }
       - name: categorias
         label: Nombres de las categorías de miembros
         type: object
         fields:
-          - { name: permanente, label: permanente, type: string }
-          - { name: doctorado, label: doctorado, type: string }
-          - { name: postdoc, label: postdoc, type: string }
-          - { name: externo, label: externo, type: string }
-          - { name: anterior, label: anterior, type: string }
+          - name: permanente
+            label: permanente
+            type: object
+            fields: [{ name: en, label: Inglés, type: string }, { name: es, label: Español, type: string }]
+          - name: doctorado
+            label: doctorado
+            type: object
+            fields: [{ name: en, label: Inglés, type: string }, { name: es, label: Español, type: string }]
+          - name: postdoc
+            label: postdoc
+            type: object
+            fields: [{ name: en, label: Inglés, type: string }, { name: es, label: Español, type: string }]
+          - name: externo
+            label: externo
+            type: object
+            fields: [{ name: en, label: Inglés, type: string }, { name: es, label: Español, type: string }]
+          - name: anterior
+            label: anterior
+            type: object
+            fields: [{ name: en, label: Inglés, type: string }, { name: es, label: Español, type: string }]
+
+  - name: textos
+    label: Textos fijos (botones, títulos de listados)
+    type: file
+    path: contenido/_datos/textos.yml

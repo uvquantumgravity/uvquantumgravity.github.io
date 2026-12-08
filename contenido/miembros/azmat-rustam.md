@@ -1,7 +1,7 @@
 ---
 nombre: "Azmat Rustam"
 categoria: doctorado
-cargo: "PhD Student"
+cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/azmat-rustam.jpg"
 email: "azrus@alumni.uv.es"

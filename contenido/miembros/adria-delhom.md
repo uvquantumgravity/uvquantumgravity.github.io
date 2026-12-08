@@ -11,14 +11,14 @@ scholar: "https://scholar.google.com/citations?user=kfXQULkAAAAJ&hl=en"
 orden: 19
 ---
 
-Mi investigación actual se centra en estudiar aspectos teóricos y observacionales de distintas teorías de gravedad modificada, particularmente teorías métrico-afines. Algunos problemas en los que he trabajado son la existencia de grados de libertad inestables (ghosts) y vacíos no triviales en estas teorías, exploración efectos observables en física de partículas y su comparación con experimentos, fenomenología de objetos compactos o definiciones de tiempo en espacios con no-metricidad. Actualmente estoy expandiendo mis intereses hacia la cosmología y los objetos compactos, de donde creo que puede extraerse información novedosa sobre la gravitación y el resto de interacciones a través de la observación de ondas gravitacionales.
+My current research focuses on studying theoretical and observational aspects of different modified gravity theories, particularly metric-affine theories. Some problems I have worked on are the existence of unstable degrees of freedom (ghosts) and non-trivial vacua in these theories, the exploration of observable effects in particle physics and their comparison with experiments, the phenomenology of compact objects, and definitions of time in spaces with non-metricity. I am currently expanding my interests towards cosmology and compact objects, from which I believe novel information about gravitation and the other interactions can be extracted through the observation of gravitational waves.
 
-## Actividad investigadora
-Estoy realizando mis estudios de doctorado en la Universidad de Valencia bajo la supervisión del profesor [Gonzalo J. Olmo](/miembros/gonzalo-j-olmo/) con un contrato de Formación del Profesorado Universitario (FPU). Hice mis estudios de grado y máster en física teórica en la Universidad de Valencia y el [IFIC](https://webific.ific.uv.es/web/) (2011-15 y 2015-16).
+## Research activity
+I am pursuing my doctoral studies at the University of Valencia under the supervision of Professor [Gonzalo J. Olmo](/members/gonzalo-j-olmo/) with a Formación del Profesorado Universitario (FPU) contract. I did my undergraduate and master's studies in theoretical physics at the University of Valencia and [IFIC](https://webific.ific.uv.es/web/) (2011-15 and 2015-16).
 
-He realizado diversas estancias de investigació breves: Una de tres meses en Louisiana State University con el Prof. Parampreet Singh (USA, 2019), tres de un mes entre la Universidade Federal do Parà y Universidade Federal da Paraíba (Brasil, 2018 y 2019) y otras en Salamanca y Granada.
+I have carried out several short research stays: one of three months at Louisiana State University with Prof. Parampreet Singh (USA, 2019), three of one month between the Universidade Federal do Parà and the Universidade Federal da Paraíba (Brazil, 2018 and 2019), and others in Salamanca and Granada.
 
-Mis publicaciones hasta el momento son las siguientes:
+My publications so far are the following:
 
 - [Comment on “Einstein-Gauss-Bonnet Gravity in Four-Dim](https://doi.org/10.1103/PhysRevLett.125.149002) J. Arrechea, A. Delhom and A. Jiménez-Cano **Phys.Rev.Lett. 125 (2020) 14, 149002** DOI: [10.1103/PhysRevLett.125.149002](https://doi.org/10.1103/PhysRevLett.125.149002)
 - [Metric-affine bumblebee gravity: quantum aspects](https://arxiv.org/abs/2010.06391) A. Delhom, J. R. Nascimento, G. J. Olmo, A. Yu. Petrov and P. J. Porfírio **e-Print: [2010.06391](https://arxiv.org/abs/2010.06391)** DOI:
@@ -36,22 +36,22 @@ Mis publicaciones hasta el momento son las siguientes:
 - [Ghosts in metric-affine higher order curvature gravity](https://doi.org/10.1140/epjc/s10052-019-7149-x) J. Beltrán Jiménez and A. Delhom **Eur.Phys.J.C 80 (2019) 8, 656** DOI: [10.1140/epjc/s10052-019-7149-x](https://doi.org/10.1140/epjc/s10052-019-7149-x)
 - [Observable traces of non-metricity: new constraints on metric-affine gravity](https://doi.org/10.1016/j.physletb.2018.03.002) A. Delhom, G. J. Olmo and M. Ronco **Phys.Lett.B 780 (2018) 294-299** DOI: [10.1016/j.physletb.2018.03.002](https://doi.org/10.1016/j.physletb.2018.03.002)
 
-Listado completo de mis publicaciones:
+Complete list of my publications:
 
-- En [INSPIRE](https://inspirehep.net/authors/1663914?ui-citation-summary=true)
-- En [Google Scholar](https://inspirehep.net/authors/1663914?ui-citation-summary=true)
-- En [ORCID](https://orcid.org/0000-0002-3497-3455)
+- On [INSPIRE](https://inspirehep.net/authors/1663914?ui-citation-summary=true)
+- On [Google Scholar](https://inspirehep.net/authors/1663914?ui-citation-summary=true)
+- On [ORCID](https://orcid.org/0000-0002-3497-3455)
 
-## Actividad docente
-He impartido problemas de **Física** en el Grado en Telecomunicaciones durante el curso 2017-2018. Actualmente imparto la parte de problemas de la asignatura de **Mecánica II**. He co-dirigido un Trabajo de Fin de Grado:
+## Teaching activity
+I taught **Physics** problem sessions in the Degree in Telecommunications during the 2017-2018 academic year. I currently teach the problem sessions of the course **Mechanics II**. I have co-supervised a Bachelor's thesis:
 
-- Espai-temps de Vaidya: formació de forats negres (Tono Llin), junto con [Gonzalo J. Olmo](/miembros/gonzalo-j-olmo/),
+- Espai-temps de Vaidya: formació de forats negres (Tono Llin), together with [Gonzalo J. Olmo](/members/gonzalo-j-olmo/),
 
-y estoy co-dirigiendo un Trabajo de Fin de Máster:
+and I am co-supervising a Master's thesis:
 
-- Creación de partículas en espacios no-Riemannianos, junto con [Gonzalo J. Olmo](/miembros/gonzalo-j-olmo/)
+- Creación de partículas en espacios no-Riemannianos, together with [Gonzalo J. Olmo](/members/gonzalo-j-olmo/)
 
-## Actividades de divulgación
-Durante mis estudios de grado colaboré durante dos años consecutivos en la organización de la [Feria Experimenta](http://www.uv.es/experimenta), y un año en la X Feria de Expociencia y, cuyos objetivos son promover una mejora de aprendizaje de la Física así como mostrar fenómenos interesantes, dirigidas a los estudiantes de secundaria y primaria. Tambié participé en la organización de la Erasmus Summer School in Physics E3F, una escuela de verno para alumos que han finalizado el instituto y de primeros cursos del grado.
+## Outreach activities
+During my undergraduate studies I collaborated for two consecutive years in the organization of the [Feria Experimenta](http://www.uv.es/experimenta), and for one year in the X Feria de Expociencia, whose aims are to promote better learning of Physics as well as to showcase interesting phenomena, aimed at secondary and primary school students. I also took part in the organization of the Erasmus Summer School in Physics E3F, a summer school for students who have finished high school and for first-year undergraduates.
 
-He impartido charlas divulgativas sobre la evolució del universo en varios eventos divulagtivos, como el Astronomy on Tap (Baton Rouge, USA) y en Westdale Middle School (Baton Rouge, USA)e, y he colaborado en la charla Mujeres en Física impartida por la prof. L Heisenberg en el colegio Ausiás March (Picanya).
+I have given popular science talks on the evolution of the universe at several outreach events, such as Astronomy on Tap (Baton Rouge, USA) and at Westdale Middle School (Baton Rouge, USA), and I collaborated in the talk Women in Physics given by Prof. L Heisenberg at the Ausiás March school (Picanya).

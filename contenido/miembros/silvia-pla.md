@@ -1,7 +1,7 @@
 ---
 nombre: "Silvia Pla García"
 categoria: doctorado
-cargo: "Estudiante de doctorado"
+cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/silvia-pla.jpg"
 email: ""
@@ -11,21 +11,21 @@ scholar: "https://scholar.google.com/citations?user=D6YSbOkAAAAJ&hl"
 orden: 10
 ---
 
-Mi investigación actual se centra en estudiar aspectos no perturbativos de la teoría cuántica de campos como la creación de partículas por campos intensos. En particular, me interesa conocer los límites de la teoría semiclásica para estudiar este tipo de procesos y sus potenciales implicaciones. También he trabajado en el desarrollo y la mejora de algunas técnicas de regularización de observables físicos dentro del marco de la teoría cuántica de campos en espacios curvos.
+My current research focuses on studying non-perturbative aspects of quantum field theory, such as particle creation by strong fields. In particular, I am interested in understanding the limits of the semiclassical theory for studying this type of process and its potential implications. I have also worked on the development and improvement of some regularization techniques for physical observables within the framework of quantum field theory in curved spacetimes.
 
-## Actividad investigadora
-Estoy realizando mis estudios de doctorado en la Universidad de Valencia bajo la supervisión del profesor José Navarro Salas con un contrato de Formación del Profesorado Universitario (FPU). Hice mis estudios de grado en la Universidad de Valencia (2012-2016) y los de máster en la Universidad Autónoma de Madrid – Instituto de Física Teórica (2016-2017), en la especialidad de física de partículas y cosmología.
+## Research activity
+I am carrying out my doctoral studies at the University of Valencia under the supervision of Professor José Navarro Salas, with a Formación del Profesorado Universitario (FPU) contract. I completed my Bachelor's degree at the University of Valencia (2012-2016) and my Master's at the Universidad Autónoma de Madrid – Instituto de Física Teórica (2016-2017), specializing in particle physics and cosmology.
 
-El año pasado (curso 2019-2020) realicé una breve estancia doctoral en la Universidad de Wake Forest (Carolina del Norte, EUA) bajo la supervisión del profesor Paul R. Anderson.
+Last year (academic year 2019-2020) I did a short doctoral research stay at Wake Forest University (North Carolina, USA) under the supervision of Professor Paul R. Anderson.
 
-También he impartido charlas en algunos congresos internacionales:
+I have also given talks at some international conferences:
 
 - 4th Valencia Winter Workshop 2020: **Particle creation by electric and gravitational fields.**
 - APS (virtual) April Meeting 2020: **Validity of the semiclassical approximation for QED in 1+1 dimensions**.
 
-El video de la charla de este último congreso puedes verlo aquí:
+You can watch the video of the talk at this last conference here:
 
-Mis publicaciones hasta el momento son las siguientes:
+My publications so far are the following:
 
 - [(F-G) summed form of the effective QED action](https://arxiv.org/abs/2011.09743) Jose Navarro-Salas and Silvia Pla **e-print: 2011.09743** DOI:
 - [Validity of the semiclassical approximation for pair production due to an electric field in 1+1 dimensions](https://arxiv.org/abs/2010.09811) Silvia Pla, Ian M. Newsome, Robert Link, Paul R. Anderson y Jose Navarro-Salas **e-print: 2010.09811** DOI:
@@ -35,22 +35,22 @@ Mis publicaciones hasta el momento son las siguientes:
 - [Translational anomaly of chiral fermions in two dimensions](https://doi.org/10.1103/PhysRevD.99.105008) Pau Beltran-Palau, Jose Navarro-Salas, and Silvia Pla **Phys.Rev.D 99 (2019) 10, 105008** DOI: [10.1103/PhysRevD.99.105008](https://doi.org/10.1103/PhysRevD.99.105008)
 - [Role of gravity in the pair creation induced by electric fields](https://doi.org/10.1103/PhysRevD.98.045015) Antonio Ferreiro, Jose Navarro-Salas, and Silvia Pla **Phys.Rev.D 98 (2018) 4, 045015** DOI: [10.1103/PhysRevD.98.045015](https://doi.org/10.1103/PhysRevD.98.045015)
 
-Listado completo de mis publicaciones:
+Complete list of my publications:
 
-- En [INSPIRE](https://inspirehep.net/authors/1694404)
-- En [Google Scholar](https://scholar.google.com/citations?user=D6YSbOkAAAAJ&hl)
-- En [ORCID](https://orcid.org/0000-0001-8286-8118)
+- On [INSPIRE](https://inspirehep.net/authors/1694404)
+- On [Google Scholar](https://scholar.google.com/citations?user=D6YSbOkAAAAJ&hl)
+- On [ORCID](https://orcid.org/0000-0001-8286-8118)
 
-## Actividad docente
-Actualmente imparto la parte de problemas de la asignatura de **Métodos Matemáticos I**, de segundo curso del grado en física. Además, co-dirijo un Trabajo de Fin de Grado:
+## Teaching activity
+I currently teach the problem sessions of the course **Mathematical Methods I**, in the second year of the Physics degree. In addition, I co-supervise a Bachelor's Thesis (Trabajo de Fin de Grado):
 
-- Corbes de rotació de galàxies, matèria obscura y dinàmica Newtoniana modificada (Teresa Merle Bolufer), junto con [Gonzalo J. Olmo](/miembros/gonzalo-j-olmo/),
+- Corbes de rotació de galàxies, matèria obscura y dinàmica Newtoniana modificada (Teresa Merle Bolufer), together with [Gonzalo J. Olmo](/members/gonzalo-j-olmo/),
 
-y un Trabajo de Fin de Máster:
+and a Master's Thesis (Trabajo de Fin de Máster):
 
-- Aspectos no-perturbativos de la acción efectiva de gravitación, QED y teorías gauge no-abelianas (Ione Morales Rosales), junto con José Navarro Salas.
+- Aspectos no-perturbativos de la acción efectiva de gravitación, QED y teorías gauge no-abelianas (Ione Morales Rosales), together with José Navarro Salas.
 
-## Actividades de divulgación
-Durante mis estudios de grado colaboré durante tres años consecutivos en la organización de la [Feria Experimenta](http://www.uv.es/experimenta), cuyo objetivo es promover una mejora de aprendizaje de la Física, dirigida a los estudiantes de secundaria.
+## Outreach activities
+During my undergraduate studies I collaborated for three consecutive years in the organization of the [Experimenta Fair](http://www.uv.es/experimenta), whose aim is to promote better learning of Physics and which is aimed at secondary school students.
 
-Además, el curso 2018-2019 participé en la iniciativa del [11 de febrero](https://11defebrero.org/) (Día Internacional de la Mujer y la Niña en la Ciencia) con la ponencia “Las madres de la ciencia”, que se dio en tres centros educativos distintos, con la colaboración de Antonio Ferreiro de Aguiar.
+In addition, in the 2018-2019 academic year I took part in the [11 de febrero](https://11defebrero.org/) initiative (International Day of Women and Girls in Science) with the talk “Las madres de la ciencia” (“The mothers of science”), which was given at three different schools, in collaboration with Antonio Ferreiro de Aguiar.

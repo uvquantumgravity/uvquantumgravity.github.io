@@ -1,1 +1,1 @@
-{ "layout": "miembro.njk", "permalink": "/miembros/{{ page.fileSlug }}/", "eleventyComputed": { "title": "{{ nombre }}" } }
+{ "permalink": false }

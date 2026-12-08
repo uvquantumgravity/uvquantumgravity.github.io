@@ -1,1 +1,1 @@
-{ "layout": "noticia.njk", "permalink": "/noticias/{{ page.fileSlug }}/" }
+{ "permalink": false }

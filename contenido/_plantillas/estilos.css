@@ -134,3 +134,8 @@ h1, h2, h3 { line-height: 1.2; color: var(--oscuro); }
 .pie__legal { border-top: 1px solid #333; margin-top: 36px; padding-top: 16px; font-size: .82rem; color: #888; }
 .lista-simple { list-style: none; margin: 0; padding: 0; }
 .lista-simple li { margin-bottom: 6px; }
+
+/* Selector de idioma y aviso de traducción */
+.menu a.idioma { margin-left: 8px; border: 1px solid #555; border-radius: 6px; padding: 6px 10px; }
+.menu a.idioma:hover { border-color: var(--acento-claro); }
+.aviso-idioma { background: var(--blanco); border-left: 4px solid var(--acento-claro); padding: 10px 14px; color: var(--suave); font-size: .92rem; }

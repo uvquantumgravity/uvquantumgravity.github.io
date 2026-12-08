@@ -1,5 +1,5 @@
 ---
-title: 7th Winter Workshop @Valencia
+title: "7th Winter Workshop @Valencia"
 date: 2023-10-02
 categoria: Workshop
 imagen: "/imagenes/noticias/7th-winter-workshop-valencia.jpg"

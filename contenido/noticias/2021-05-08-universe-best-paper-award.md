@@ -1,7 +1,7 @@
 ---
-title: Universe 2021 Best Paper Award selects our group
+title: "Universe 2021 Best Paper Award selects our group"
 date: 2021-05-08
-categoria: Premios
+categoria: Awards
 imagen: "/imagenes/noticias/universe-best-paper-award.jpg"
 ---
 
