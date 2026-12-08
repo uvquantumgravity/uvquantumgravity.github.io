@@ -7,30 +7,31 @@ eleventyComputed:
   title: "{{ textos[lang].miembros }}"
 ---
 {%- set T = textos[lang] -%}
-<section class="titular">
-  <div class="contenedor">
-    <h1>{{ title }}</h1>
-    <p class="titular__sub">{{ T.miembros_sub }}</p>
-  </div>
-</section>
-<section class="contenedor seccion">
+{%- set titulo = title -%}{%- set sub = T.miembros_sub -%}
+{% include "titular.njk" %}
+<div class="contenedor bloque">
   {% for clave, nombreCategoria in sitio.categorias %}
     {% set gente = collections.miembros | deIdioma(lang) | deCategoria(clave) %}
     {% if gente.length %}
-    <h2 class="seccion__titulo">{{ nombreCategoria | t(lang) }}</h2>
-    <div class="rejilla rejilla--personas">
-      {% for e in gente %}
-      {% set d = e.item.data %}
-      <a class="persona" href="{{ e.url }}">
-        {% if d.foto %}<img src="{{ d.foto }}" alt="" loading="lazy">
-        {% else %}<div class="persona__iniciales">{{ d.nombre | iniciales }}</div>{% endif %}
-        <strong>{{ d.nombre }}</strong>
+    <section class="grupo-personas">
+      <h2 class="seccion-titulo seccion-titulo--medio aparece">{{ nombreCategoria | t(lang) }}</h2>
+      <ul class="personas">
+        {% for e in gente %}
+        {% set d = e.item.data %}
         {% set cargo = e | campo("cargo") %}
-        {% if cargo %}<span>{{ cargo }}</span>{% endif %}
-        {% if d.institucion and clave != "permanente" and clave != "doctorado" %}<span>{{ e | campo("institucion") }}</span>{% endif %}
-      </a>
-      {% endfor %}
-    </div>
+        <li class="aparece">
+          <a class="persona" href="{{ e.url }}">
+            <div class="persona__foto">
+              <div class="marco">{% if d.foto %}<img src="{{ d.foto }}" alt="" loading="lazy">{% else %}<span aria-hidden="true">{{ d.nombre | iniciales }}</span>{% endif %}</div>
+            </div>
+            <strong>{{ d.nombre }}</strong>
+            {% if cargo %}<span>{{ cargo }}</span>{% endif %}
+            {% if d.institucion and clave != "permanente" and clave != "doctorado" %}<span>{{ e | campo("institucion") }}</span>{% endif %}
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
     {% endif %}
   {% endfor %}
-</section>
+</div>

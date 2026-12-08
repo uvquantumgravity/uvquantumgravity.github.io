@@ -182,19 +182,21 @@ content:
         label: Portada
         type: object
         fields:
-          - name: titulo
-            label: Título grande
-            type: object
-            fields:
-              - { name: en, label: Inglés, type: string }
-              - { name: es, label: Español, type: string }
-          - name: subtitulo
-            label: Subtítulo
+          - name: intro
+            label: "Frase de presentación (debajo de la portada)"
             type: object
             fields:
               - { name: en, label: Inglés, type: text }
               - { name: es, label: Español, type: text }
-          - { name: imagen, label: Imagen de fondo, type: image }
+      - name: logos
+        label: Logos de instituciones (portada y pie)
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: imagen, label: "Logo (fondo transparente; se muestra en blanco)", type: image }
+          - { name: enlace, label: Enlace, type: string }
+          - { name: alto, label: "Altura en píxeles (p. ej. 40)", type: number }
       - name: menu
         label: Menú
         type: object

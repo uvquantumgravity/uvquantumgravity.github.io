@@ -1,6 +1,8 @@
 {%- set L = lang or "en" -%}
 {%- set T = textos[L] -%}
 {%- set OTRO = "en" if L == "es" else "es" -%}
+{#- Páginas interiores: barra superior oscura y fija -#}
+{%- set interior = page.url != "/" and page.url != "/es/" -%}
 <!doctype html>
 <html lang="{{ L }}">
 <head>
@@ -8,63 +10,79 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if title %}{{ title }} · {% endif %}{{ sitio.nombre }}</title>
   <meta name="description" content="{{ sitio.descripcion | t(L) }}">
+  <meta name="theme-color" content="#0d0d0f">
   <link rel="alternate" hreflang="{{ OTRO }}" href="{{ page.url | otroIdioma(L) }}">
-  <link rel="icon" href="/imagenes/logo.svg" type="image/svg+xml">
+  <link rel="icon" href="/imagenes/logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Raleway:wght@800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="/estilos.css">
+  <script src="/js/web.js" defer></script>
+  <script src="/js/espaciotiempo.js" defer></script>
+  <script src="/js/orbita.js" defer></script>
 </head>
-<body>
-  <header class="cabecera">
-    <div class="contenedor cabecera__fila">
-      <a class="marca" href="/">
-        <img src="/imagenes/logo.png" alt="{{ sitio.nombre }}" height="48" style="height:48px;width:auto">
+<body{% if interior %} class="interior"{% endif %}>
+  <a class="saltar" href="#contenido">{{ T.saltar }}</a>
+  <header class="cabecera{% if interior %} cabecera--barra{% endif %}">
+    <div class="cabecera__fila">
+      <a class="marca" href="/" aria-label="{{ sitio.nombre }}">
+        <img src="/imagenes/logo.png" alt="{{ sitio.nombre }}" width="193" height="85">
       </a>
-      <input type="checkbox" id="abrir-menu" class="menu-check" aria-label="{{ T.menu }}">
-      <label for="abrir-menu" class="menu-boton"><span></span><span></span><span></span></label>
-      <nav class="menu">
-        {% for item in sitio.menu %}
-          {% set destino = item.enlace | enIdioma(L) %}
-          {% set activo = (page.url == destino) or (item.enlace != "/" and page.url.startsWith(destino)) %}
-          <a href="{{ item.enlace }}"{% if activo %} class="activo" aria-current="page"{% endif %}>{{ item.texto | t(L) }}</a>
-        {% endfor %}
-        <a class="idioma" href="{{ page.url | otroIdioma(L) }}" hreflang="{{ OTRO }}" lang="{{ OTRO }}" title="{{ T.otro_idioma }}">{{ OTRO | upper }}</a>
+      <input type="checkbox" id="abrir-menu" class="menu-check">
+      <label for="abrir-menu" class="menu-boton" aria-label="{{ T.menu }}"><span></span><span></span></label>
+      <nav class="menu" aria-label="{{ T.menu }}">
+        <ul class="menu__lista">
+          {% for item in sitio.menu %}
+            {% set destino = item.enlace | enIdioma(L) %}
+            {% set activo = (page.url == destino) or (item.enlace != "/" and page.url.startsWith(destino)) %}
+            <li><a href="{{ item.enlace }}"{% if activo %} class="activo" aria-current="page"{% endif %}>{{ item.texto | t(L) }}</a></li>
+          {% endfor %}
+        </ul>
+        <p class="idiomas">
+          <span class="idiomas__actual" lang="{{ L }}">{{ L | upper }}</span>
+          <a href="{{ page.url | otroIdioma(L) }}" hreflang="{{ OTRO }}" lang="{{ OTRO }}" title="{{ T.otro_idioma }}">{{ OTRO | upper }}</a>
+        </p>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="contenido">
     {{ content | safe }}
   </main>
 
   <footer class="pie">
     <div class="contenedor pie__rejilla">
-      <div>
-        <strong class="pie__nombre">{{ sitio.nombre }}</strong>
+      <div class="pie__marca">
+        <img src="/imagenes/logo.png" alt="{{ sitio.nombre }}" width="193" height="85">
         <p>{{ sitio.lema | t(L) }}</p>
       </div>
       <div>
-        <h4>{{ T.contacto }}</h4>
+        <h2 class="rotulo">{{ T.contacto }}</h2>
         <p>{{ sitio.contacto.direccion }}<br>{{ sitio.contacto.ciudad }}<br>
         {{ T.telefono }} {{ sitio.contacto.telefono }}<br>
         <a href="mailto:{{ sitio.contacto.email }}">{{ sitio.contacto.email }}</a></p>
       </div>
       <div>
-        <h4>{{ T.siguenos }}</h4>
+        <h2 class="rotulo">{{ T.siguenos }}</h2>
         <ul class="lista-simple">
           {% for r in sitio.redes %}<li><a href="{{ r.enlace }}" target="_blank" rel="noopener">{{ r.nombre }}</a></li>{% endfor %}
         </ul>
       </div>
       <div>
-        <h4>{{ T.instituciones }}</h4>
+        <h2 class="rotulo">{{ T.instituciones }}</h2>
         <ul class="lista-simple">
           {% for i in sitio.instituciones %}<li><a href="{{ i.enlace }}" target="_blank" rel="noopener">{{ i.nombre | t(L) }}</a></li>{% endfor %}
         </ul>
       </div>
     </div>
-    <div class="contenedor pie__legal">© {{ sitio.nombre }} · Universitat de València – IFIC (UV-CSIC) ·
-      <a href="{{ page.url | otroIdioma(L) }}" hreflang="{{ OTRO }}" lang="{{ OTRO }}">{{ T.otro_idioma }}</a></div>
+    <div class="contenedor pie__base">
+      <div class="logos">
+        {% for l in sitio.logos %}<a href="{{ l.enlace }}" target="_blank" rel="noopener"><img src="{{ l.imagen }}" alt="{{ l.nombre }}" style="--alto: {{ l.alto or 40 }}px"></a>{% endfor %}
+      </div>
+      <p>© {{ sitio.nombre }} ·
+        <a href="{{ page.url | otroIdioma(L) }}" hreflang="{{ OTRO }}" lang="{{ OTRO }}">{{ T.otro_idioma }}</a></p>
+    </div>
   </footer>
 </body>
 </html>

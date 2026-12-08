@@ -159,5 +159,8 @@ Para un salto de línea sin cambiar de párrafo, termina la línea con `\`. Para
 
 - **Dar acceso a alguien:** en GitHub, *Settings → Collaborators → Add people*. Con eso ya puede usar el editor visual (opción A) o GitHub (opción B).
 - **Cambiar colores o diseño:** `contenido/_plantillas/estilos.css` (los colores están arriba del todo).
+- **Fondo animado de la portada** (la malla de espacio-tiempo): `contenido/js/espaciotiempo.js`, bloque `AJUSTES` (posición y peso de las masas, opacidad de las líneas).
+- **Cabecera de las páginas interiores**: el título va sobre el papel y a su derecha se dibujan, a tinta, ondas gravitacionales de una binaria. Se ajusta en el mismo archivo, bloque `AJUSTES.papel` (y `FIRMAS.ondas`).
+- **Logos de la portada y del pie** (UV, IFIC): en *Ajustes generales → Logos*. Conviene que tengan fondo transparente; se muestran en blanco.
 - **Textos fijos** (botones, "Read more", títulos de listados): `contenido/_datos/textos.yml`.
 - Detalles técnicos (cómo instalar, probar en local, dominio): ver `README.md`.

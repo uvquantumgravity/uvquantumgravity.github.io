@@ -7,21 +7,8 @@ eleventyComputed:
   title: "{{ textos[lang].investigacion }}"
 ---
 {%- set T = textos[lang] -%}
-<section class="titular">
-  <div class="contenedor">
-    <h1>{{ title }}</h1>
-    <p class="titular__sub">{{ T.investigacion_sub }}</p>
-  </div>
-</section>
-<section class="contenedor seccion">
-  <div class="rejilla rejilla--2">
-    {% for e in collections.investigacion | deIdioma(lang) %}
-    <a class="tarjeta tarjeta--linea tarjeta--grande" href="{{ e.url }}">
-      <h3>{{ e | campo("title") }}</h3>
-      <p class="tarjeta__lema">{{ e | campo("subtitulo") }}</p>
-      <p>{{ e | cuerpo | resumen(230) }}</p>
-      <span class="mas">{{ T.leer_mas }}</span>
-    </a>
-    {% endfor %}
-  </div>
+{%- set titulo = title -%}{%- set sub = T.investigacion_sub -%}
+{% include "titular.njk" %}
+<section class="bloque-oscuro bloque-oscuro--pegado">
+  {% include "orbita.njk" %}
 </section>

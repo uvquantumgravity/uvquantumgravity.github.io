@@ -5,57 +5,58 @@ permalink: "{{ '/es/' if lang == 'es' else '/' }}"
 layout: base.njk
 ---
 {%- set T = textos[lang] -%}
-<section class="portada" style="--fondo: url('{{ sitio.portada.imagen | url }}')">
+<section class="portada" data-espaciotiempo="portada">
+  <div class="portada__velo" aria-hidden="true"></div>
+  <div class="portada__contenido">
+    <h1 class="portada__titulo">{{ sitio.nombre }}</h1>
+    <p class="portada__lema">{{ sitio.lema | t(lang) }}</p>
+    <div class="logos logos--portada">
+      {% for l in sitio.logos %}<a href="{{ l.enlace }}" target="_blank" rel="noopener"><img src="{{ l.imagen }}" alt="{{ l.nombre }}" style="--alto: {{ l.alto or 40 }}px"></a>{% endfor %}
+    </div>
+  </div>
+  <a class="portada__bajar" href="#intro" aria-label="{{ T.sobre }}"><span></span></a>
+</section>
+
+<section class="bloque" id="intro">
   <div class="contenedor">
-    <p class="etiqueta etiqueta--clara">{{ sitio.lema | t(lang) }}</p>
-    <h1>{{ sitio.portada.titulo | t(lang) }}</h1>
-    <p class="portada__sub">{{ sitio.portada.subtitulo | t(lang) }}</p>
-    <p><a class="boton" href="/about/">{{ T.conocenos }}</a>
-       <a class="boton boton--contorno" href="/research/">{{ T.nuestra_investigacion }}</a></p>
-  </div>
-</section>
-
-{% set destacadas = collections.noticias | deIdioma(lang) | destacadas %}
-{% if destacadas.length %}
-<section class="contenedor seccion">
-  <h2 class="seccion__titulo">{{ T.destacado }}</h2>
-  <div class="destacadas">
-    {% for e in destacadas | primeros(2) %}
-    {% set img = e | campo("imagen") %}
-    <a class="destacada" href="{{ e.url }}">
-      {% if img %}<img src="{{ img }}" alt="">{% endif %}
-      <div>
-        <p class="etiqueta">{{ e.item.date | fecha(lang) }}</p>
-        <h3>{{ e | campo("title") }}</h3>
-        <p>{{ (e | campo("resumen")) or (e | cuerpo | resumen(200)) }}</p>
-        <span class="mas">{{ T.saber_mas }}</span>
-      </div>
-    </a>
-    {% endfor %}
-  </div>
-</section>
-{% endif %}
-
-<section class="franja">
-  <div class="contenedor seccion">
-    <h2 class="seccion__titulo">{{ T.lineas }}</h2>
-    <div class="rejilla rejilla--3">
-      {% for e in collections.investigacion | deIdioma(lang) %}
-      <a class="tarjeta tarjeta--linea" href="{{ e.url }}">
-        <h3>{{ e | campo("title") }}</h3>
-        <p>{{ e | campo("subtitulo") }}</p>
-      </a>
-      {% endfor %}
+    <h2 class="seccion-titulo aparece">{{ T.sobre }}</h2>
+    <div class="aparece">
+      <p class="entradilla">{{ sitio.portada.intro | t(lang) }}</p>
+      <p><a class="enlace-flecha" href="/about/">{{ T.leer_mas }}</a></p>
     </div>
   </div>
 </section>
 
-<section class="contenedor seccion">
-  <h2 class="seccion__titulo">{{ T.ultimas_noticias }}</h2>
-  <div class="rejilla rejilla--3">
-    {% for e in collections.noticias | deIdioma(lang) | primeros(6) %}
-      {% include "tarjeta-noticia.njk" %}
-    {% endfor %}
+<section class="bloque-oscuro">
+  <div class="contenedor aparece">
+    <h2 class="seccion-titulo">{{ T.lineas }}</h2>
   </div>
-  <p class="centrado"><a class="boton" href="/news/">{{ T.todas_noticias }}</a></p>
+  {% include "orbita.njk" %}
+</section>
+
+{% set todas = collections.noticias | deIdioma(lang) %}
+{% set destacada = (todas | destacadas)[0] %}
+<section class="bloque">
+  <div class="contenedor">
+    <div class="bloque__cabeza aparece">
+      <h2 class="seccion-titulo">{{ T.ultimas_noticias }}</h2>
+      <a class="enlace-flecha" href="/news/">{{ T.todas_noticias }}</a>
+    </div>
+    {% if destacada %}
+    {% set img = destacada | campo("imagen") %}
+    <a class="destacada aparece" href="{{ destacada.url }}">
+      {% if img %}<img src="{{ img }}" alt="" loading="lazy">{% endif %}
+      <div>
+        <p class="meta"><time datetime="{{ destacada.item.date.toISOString() }}">{{ destacada.item.date | fecha(lang) }}</time>{% if destacada.item.data.categoria %}<span>{{ destacada.item.data.categoria }}</span>{% endif %}</p>
+        <h3>{{ destacada | campo("title") }}</h3>
+        <p>{{ (destacada | campo("resumen")) or (destacada | cuerpo | resumen(220)) }}</p>
+      </div>
+    </a>
+    {% endif %}
+    <div class="rejilla-noticias">
+      {% for e in todas | excepto(destacada) | primeros(3) %}
+        {% include "tarjeta-noticia.njk" %}
+      {% endfor %}
+    </div>
+  </div>
 </section>

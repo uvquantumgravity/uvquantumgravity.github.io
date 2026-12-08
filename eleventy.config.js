@@ -32,6 +32,7 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy("contenido/imagenes");
   eleventyConfig.addPassthroughCopy("contenido/documentos");
+  eleventyConfig.addPassthroughCopy("contenido/js");
   eleventyConfig.addPassthroughCopy({ "contenido/_plantillas/estilos.css": "estilos.css" });
 
   // ── Colecciones ────────────────────────────────────────────────
@@ -80,6 +81,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("deIdioma", (lista, lang) => lista.filter((e) => e.lang === lang));
   eleventyConfig.addFilter("deCategoria", (lista, cat) => lista.filter((e) => e.item.data.categoria === cat));
   eleventyConfig.addFilter("destacadas", (lista) => lista.filter((e) => e.item.data.destacada));
+  eleventyConfig.addFilter("excepto", (lista, e) => (e ? lista.filter((x) => x !== e) : lista));
   eleventyConfig.addFilter("primeros", (lista, n) => lista.slice(0, n));
   eleventyConfig.addFilter("buscar", (lista, slug, lang) => lista.find((e) => e.slug === slug && e.lang === lang));
   eleventyConfig.addFilter("enIdioma", (ruta, lang) => `${prefijo(lang)}${ruta}`);
@@ -92,10 +94,13 @@ export default function (eleventyConfig) {
     return lang === "en" ? `${mes} ${dia}, ${anyo}` : `${dia} ${mes} ${anyo}`;
   });
   eleventyConfig.addFilter("iniciales", (nombre = "") =>
-    nombre.replace(/^(Dr\.|Dra\.|Prof\.)\s*/, "").split(/\s+/).filter(Boolean).slice(0, 2).map((p) => p[0]).join("")
+    {
+      const p = nombre.replace(/^(Dr\.|Dra\.|Prof\.)\s*/, "").split(/\s+/).filter((x) => /^\p{Lu}/u.test(x));
+      return p.length > 1 ? p[0][0] + p[p.length - 1][0] : (p[0] || "")[0] || "";
+    }
   );
   eleventyConfig.addFilter("resumen", (html = "", n = 220) => {
-    const t = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    const t = html.replace(/<h[1-6][^>]*>[\s\S]*?<\/h[1-6]>/g, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     return t.length > n ? t.slice(0, n).replace(/\s\S*$/, "") + "…" : t;
   });
 
@@ -108,7 +113,7 @@ export default function (eleventyConfig) {
     // (Si la web vive en una subcarpeta, los enlaces ya pueden llevar ese prefijo.)
     const base = ("/" + (process.env.PATH_PREFIX || "/") + "/").replace(/\/+/g, "/");
     const esc = base.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const patron = new RegExp(`\\shref="(?:${esc}|/)(?!es/|es"|imagenes/|documentos/|/)([^"]*)"`);
+    const patron = new RegExp(`\\shref="(?:${esc}|/)(?!es/|es"|imagenes/|documentos/|js/|/)([^"]*)"`);
     return html.replace(/<a\b[^>]*>/g, (etiqueta) => {
       if (/\shreflang=/.test(etiqueta)) return etiqueta;
       return etiqueta.replace(patron, ` href="${base}es/$1"`);

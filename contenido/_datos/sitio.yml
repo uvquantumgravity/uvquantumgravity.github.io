@@ -13,15 +13,23 @@ descripcion:
   en: Research group on gravitation, black holes, cosmology and gravitational waves at the University of Valencia and IFIC (UV-CSIC).
   es: Grupo de investigación en gravitación, agujeros negros, cosmología y ondas gravitacionales de la Universitat de València e IFIC (UV-CSIC).
 
-# Texto grande de la portada
+# Portada: el nombre y el lema de arriba aparecen en grande sobre el fondo animado.
+# "intro" es el párrafo que se ve justo debajo, al hacer scroll.
 portada:
-  titulo:
-    en: Black holes, cosmology and quantum gravity
-    es: Agujeros negros, cosmología y gravedad cuántica
-  subtitulo:
+  intro:
     en: We study the classical and quantum aspects of gravitation, from the early universe to the laboratory.
     es: Estudiamos los aspectos clásicos y cuánticos de la gravitación, desde el universo primitivo hasta el laboratorio.
-  imagen: /imagenes/portada.svg
+
+# Logos de las instituciones (portada y pie de página). "alto" = altura en píxeles.
+logos:
+  - nombre: Universitat de València
+    imagen: /imagenes/instituciones/uv.svg
+    enlace: https://www.uv.es/
+    alto: 46
+  - nombre: Instituto de Física Corpuscular (IFIC)
+    imagen: /imagenes/instituciones/ific.png
+    enlace: https://webific.ific.uv.es/web/
+    alto: 34
 
 # Menú superior (el orden de esta lista es el orden del menú).
 # Los enlaces se escriben siempre en su forma inglesa; la versión

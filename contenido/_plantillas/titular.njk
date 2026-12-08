@@ -1,0 +1,10 @@
+{#- Título de las páginas interiores, sobre fondo claro. A la derecha, dibujadas
+    a tinta, ondas gravitacionales de una binaria (js/espaciotiempo.js).
+    Variables: rotulo, rotuloEnlace, titulo, sub -#}
+<header class="titular" data-espaciotiempo="papel" data-firma="ondas">
+  <div class="contenedor">
+    {% if rotulo %}<p class="rotulo">{% if rotuloEnlace %}<a href="{{ rotuloEnlace }}">{{ rotulo }}</a>{% else %}{{ rotulo }}{% endif %}</p>{% endif %}
+    <h1>{{ titulo }}</h1>
+    {% if sub %}<p class="titular__sub">{{ sub }}</p>{% endif %}
+  </div>
+</header>

@@ -8,22 +8,26 @@ en:
   lineas: Research lines
   ultimas_noticias: Latest news
   todas_noticias: All news
-  saber_mas: Read more →
-  leer_mas: Read more →
+  saber_mas: Read more
+  leer_mas: Read more
   noticias_sub: Workshops, seminars, papers and group news.
   miembros: Members
   miembros_sub: The people who make up UV-QG.
   investigacion: Research
   investigacion_sub: Classical and quantum aspects of gravitation.
-  volver_noticias: ← All news
-  volver_miembros: ← All members
-  volver_lineas: ← All research lines
+  volver_noticias: All news
+  volver_miembros: All members
+  volver_lineas: All research lines
   contacto: Contact
   siguenos: Follow us
   instituciones: Institutions
   telefono: Phone
   sin_traduccion: ""
-  menu: Open menu
+  menu: Menu
+  saltar: Skip to content
+  sobre: About us
+  ver_mas: More
+  todos_miembros: All members
 es:
   idioma: Español
   otro_idioma: English
@@ -33,19 +37,23 @@ es:
   lineas: Líneas de investigación
   ultimas_noticias: Últimas noticias
   todas_noticias: Todas las noticias
-  saber_mas: Saber más →
-  leer_mas: Leer más →
+  saber_mas: Saber más
+  leer_mas: Leer más
   noticias_sub: Workshops, seminarios, artículos y novedades del grupo.
   miembros: Miembros
   miembros_sub: Las personas que forman UV-QG.
   investigacion: Investigación
   investigacion_sub: Aspectos clásicos y cuánticos de la gravitación.
-  volver_noticias: ← Todas las noticias
-  volver_miembros: ← Todos los miembros
-  volver_lineas: ← Todas las líneas de investigación
+  volver_noticias: Todas las noticias
+  volver_miembros: Todos los miembros
+  volver_lineas: Todas las líneas de investigación
   contacto: Contacto
   siguenos: Síguenos
   instituciones: Instituciones
   telefono: Tel.
   sin_traduccion: "Este contenido todavía no está traducido al español."
-  menu: Abrir menú
+  menu: Menú
+  saltar: Saltar al contenido
+  sobre: Sobre el grupo
+  ver_mas: Más
+  todos_miembros: Todos los miembros

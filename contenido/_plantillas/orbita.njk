@@ -1,0 +1,9 @@
+{#- Líneas de investigación orbitando alrededor del agujero negro (ver js/orbita.js) -#}
+<div class="orbita" data-orbita>
+  <canvas class="orbita__pozo" aria-hidden="true"></canvas>
+  <ul class="orbita__lineas">
+    {% for e in collections.investigacion | deIdioma(lang) %}
+    <li><a href="{{ e.url }}"><span class="orbita__titulo">{{ e | campo("title") }}</span>{% set sub = e | campo("subtitulo") %}{% if sub %}<span class="orbita__sub">{{ sub }}</span>{% endif %}</a></li>
+    {% endfor %}
+  </ul>
+</div>

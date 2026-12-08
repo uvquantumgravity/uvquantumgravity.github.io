@@ -1,0 +1,44 @@
+// Pequeños detalles de interacción: cabecera al hacer scroll, aparición suave
+// de bloques y paralaje de la portada. La web funciona igual sin este archivo.
+(() => {
+  const raiz = document.documentElement;
+  const cabecera = document.querySelector(".cabecera");
+  const portada = document.querySelector(".portada");
+  const reducido = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  let pendiente = false;
+  function alDesplazar() {
+    pendiente = false;
+    const y = window.scrollY;
+    cabecera?.classList.toggle("cabecera--solida", y > 40);
+    if (portada && !reducido) {
+      const d = Math.min(1, y / portada.offsetHeight);
+      portada.style.setProperty("--d", d.toFixed(3));
+    }
+  }
+  window.addEventListener("scroll", () => {
+    if (!pendiente) { pendiente = true; requestAnimationFrame(alDesplazar); }
+  }, { passive: true });
+  alDesplazar();
+
+  // Bloques que aparecen al entrar en pantalla
+  const bloques = document.querySelectorAll(".aparece");
+  if ("IntersectionObserver" in window && !reducido) {
+    const obs = new IntersectionObserver((entradas) => {
+      for (const e of entradas) {
+        if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); }
+      }
+    }, { rootMargin: "0px 0px -8% 0px" });
+    bloques.forEach((b, i) => { b.style.setProperty("--retardo", `${(i % 4) * 70}ms`); obs.observe(b); });
+  } else {
+    bloques.forEach((b) => b.classList.add("visible"));
+  }
+
+  // Cerrar el menú móvil al pulsar un enlace o Escape
+  const check = document.getElementById("abrir-menu");
+  if (check) {
+    document.querySelectorAll(".menu a").forEach((a) => a.addEventListener("click", () => { check.checked = false; }));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") check.checked = false; });
+    check.addEventListener("change", () => raiz.classList.toggle("menu-abierto", check.checked));
+  }
+})();

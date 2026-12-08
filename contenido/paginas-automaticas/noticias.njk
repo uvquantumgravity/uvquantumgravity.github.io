@@ -7,16 +7,22 @@ eleventyComputed:
   title: "{{ 'Noticias' if lang == 'es' else 'News' }}"
 ---
 {%- set T = textos[lang] -%}
-<section class="titular">
-  <div class="contenedor">
-    <h1>{{ title }}</h1>
-    <p class="titular__sub">{{ T.noticias_sub }}</p>
-  </div>
-</section>
-<section class="contenedor seccion">
-  <div class="rejilla rejilla--3">
+{%- set titulo = title -%}{%- set sub = T.noticias_sub -%}
+{% include "titular.njk" %}
+<section class="contenedor bloque">
+  <ol class="lista-noticias">
     {% for e in collections.noticias | deIdioma(lang) %}
-      {% include "tarjeta-noticia.njk" %}
+    {% set img = e | campo("imagen") %}
+    <li class="aparece">
+      <a href="{{ e.url }}">
+        <p class="meta"><time datetime="{{ e.item.date.toISOString() }}">{{ e.item.date | fecha(lang) }}</time>{% if e.item.data.categoria %}<span>{{ e.item.data.categoria }}</span>{% endif %}</p>
+        <div>
+          <h2>{{ e | campo("title") }}</h2>
+          <p>{{ (e | campo("resumen")) or (e | cuerpo | resumen(200)) }}</p>
+        </div>
+        {% if img %}<img src="{{ img }}" alt="" loading="lazy">{% else %}<span></span>{% endif %}
+      </a>
+    </li>
     {% endfor %}
-  </div>
+  </ol>
 </section>
