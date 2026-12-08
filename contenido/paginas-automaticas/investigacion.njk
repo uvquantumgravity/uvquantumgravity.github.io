@@ -1,5 +1,6 @@
 ---
 pagination: { data: idiomas, size: 1, alias: lang }
+eleventyImport: { collections: [noticias, miembros, investigacion, paginas] }
 permalink: "{{ '/es' if lang == 'es' }}/research/"
 layout: base.njk
 eleventyComputed:
