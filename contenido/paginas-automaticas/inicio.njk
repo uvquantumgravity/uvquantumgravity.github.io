@@ -7,11 +7,12 @@ layout: base.njk
 {%- set T = textos[lang] -%}
 <section class="portada" data-espaciotiempo="portada">
   <div class="portada__velo" aria-hidden="true"></div>
+  <img class="portada__emblema" src="/imagenes/logo-emblema.png" alt="" aria-hidden="true">
   <div class="portada__contenido">
     <h1 class="portada__titulo">{{ sitio.nombre }}</h1>
     <p class="portada__lema">{{ sitio.lema | t(lang) }}</p>
     <div class="logos logos--portada">
-      {% for l in sitio.logos %}<a href="{{ l.enlace }}" target="_blank" rel="noopener"><img src="{{ l.imagen }}" alt="{{ l.nombre }}" style="--alto: {{ l.alto or 40 }}px"></a>{% endfor %}
+      {% for l in sitio.logos %}<a{% if l.clase %} class="{{ l.clase }}"{% endif %} href="{{ l.enlace }}" target="_blank" rel="noopener"><img{% if l.clase %} class="{{ l.clase }}"{% endif %} src="{{ l.imagen }}" alt="{{ l.nombre }}" style="--alto: {{ l.alto or 40 }}px"></a>{% endfor %}
     </div>
   </div>
   <a class="portada__bajar" href="#intro" aria-label="{{ T.sobre }}"><span></span></a>
@@ -45,9 +46,9 @@ layout: base.njk
     {% if destacada %}
     {% set img = destacada | campo("imagen") %}
     <a class="destacada aparece" href="{{ destacada.url }}">
-      {% if img %}<img src="{{ img }}" alt="" loading="lazy">{% endif %}
+      {% if img %}<img{% if destacada.item.data.imagen_completa %} class="destacada__imagen--completa"{% endif %} src="{{ img }}" alt="" loading="lazy">{% endif %}
       <div>
-        <p class="meta"><time datetime="{{ destacada.item.date.toISOString() }}">{{ destacada.item.date | fecha(lang) }}</time>{% if destacada.item.data.categoria %}<span>{{ destacada.item.data.categoria }}</span>{% endif %}</p>
+        <p class="meta"><time datetime="{{ destacada.item.date.toISOString() }}">{{ destacada.item.date | fecha(lang) }}</time>{% if destacada.item.data.categoria %}<span>{{ T.categoria_paper if destacada.item.data.categoria | lower == "paper" else destacada.item.data.categoria }}</span>{% endif %}</p>
         <h3>{{ destacada | campo("title") }}</h3>
         <p>{{ (destacada | campo("resumen")) or (destacada | cuerpo | resumen(220)) }}</p>
       </div>

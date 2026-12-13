@@ -1,5 +1,6 @@
 ---
 cargo: "Investigador distinguido GenT"
+foto: "/imagenes/miembros/adrian-del-rio-vega.png"
 ---
 
 ## Actividad investigadora

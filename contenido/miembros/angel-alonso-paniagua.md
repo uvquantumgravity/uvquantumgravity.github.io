@@ -4,12 +4,12 @@ categoria: doctorado
 cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/angel-alonso-paniagua.jpg"
-email: ""
+email: "anapa8@alumni.uv.es"
 inspire: ""
 orcid: ""
 scholar: ""
 web: ""
-orden: 12
+orden: 10
 ---
 
 ## Research activity

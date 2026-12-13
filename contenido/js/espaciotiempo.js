@@ -14,7 +14,7 @@
 
   const AJUSTES = {
     portada: { cerca: -5, lejos: 48, paso: 0.75, camY: -6, camZ: 3.2, incl: 0.3, eje: 0.38,
-      centro: { x: 3.4, y: 7.5 }, masa: 1.7, cursor: 1.8, alpha: 0.42 },
+      centro: { x: 0, y: 7.5 }, radio: 5.44, masa: 1.7, cursor: 1.8, alpha: 0.44 },
     // Cabecera clara de las páginas interiores: líneas a tinta sobre el papel
     papel: { cerca: -4, lejos: 16, paso: 0.28, camY: -6, camZ: 5, incl: 0.62, eje: 0.5, tinta: "24,24,26",
       centro: { x: 2.4, y: 1 }, masa: 0.35, cursor: 0.5, alpha: 0.75, ondaK: 4, ondaA: 0.25 },
@@ -26,7 +26,7 @@
     binaria: (P) => ({
       masas: [masa(P.masa, 0.65), masa(P.masa, 0.65)],
       mover(ms, t, cx, cy) {
-        const a = t * 0.22, r = 1.1;
+        const a = t * 0.22, r = P.radio || 1.1;
         ms[0].x = cx + r * Math.cos(a); ms[0].y = cy + r * Math.sin(a);
         ms[1].x = cx - r * Math.cos(a); ms[1].y = cy - r * Math.sin(a);
       },

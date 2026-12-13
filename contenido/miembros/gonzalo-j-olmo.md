@@ -1,7 +1,7 @@
 ---
 nombre: "Gonzalo J. Olmo"
 categoria: permanente
-cargo: "Associate Professor"
+cargo: "Professor"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/gonzalo-j-olmo.jpg"
 email: "gonzalo.olmo@uv.es"
@@ -14,7 +14,7 @@ orden: 4
 My research focuses on the study of Physics beyond the limits of General Relativity, both in its classical and quantum aspects, and in regimes where new phenomena are expected.
 
 ## Research activity
-I am currently an Associate Professor in the [Department of Theoretical Physics](https://www.uv.es/fisteo) of the Universitat de Valencia, which together with [IFIC](https://webific.ific.uv.es/web/) forms a joint centre of the UV and the CSIC. I also completed my undergraduate studies (1996-2001) and my PhD (2001-2005) at this university. My thesis, supervised by José Navarro Salas, dealt with black holes, quantum correlations and cosmology. After that, I held several postdoctoral positions:
+I am currently a Professor in the [Department of Theoretical Physics](https://www.uv.es/fisteo) of the Universitat de Valencia, which together with [IFIC](https://webific.ific.uv.es/web/) forms a joint centre of the UV and the CSIC. I also completed my undergraduate studies (1996-2001) and my PhD (2001-2005) at this university. My thesis, supervised by José Navarro Salas, dealt with black holes, quantum correlations and cosmology. After that, I held several postdoctoral positions:
 
 - University of Wisconsin-Milwaukee (Milwaukee, USA) between 2005-2007.
 - Perimeter Institute for Theoretical Physics (Waterloo, Canada) between 2007-2008.

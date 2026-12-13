@@ -78,7 +78,7 @@
     </div>
     <div class="contenedor pie__base">
       <div class="logos">
-        {% for l in sitio.logos %}<a href="{{ l.enlace }}" target="_blank" rel="noopener"><img src="{{ l.imagen }}" alt="{{ l.nombre }}" style="--alto: {{ l.alto or 40 }}px"></a>{% endfor %}
+        {% for l in sitio.logos %}<a{% if l.clase %} class="{{ l.clase }}"{% endif %} href="{{ l.enlace }}" target="_blank" rel="noopener"><img{% if l.clase %} class="{{ l.clase }}"{% endif %} src="{{ l.imagen }}" alt="{{ l.nombre }}" style="--alto: {{ l.alto or 40 }}px"></a>{% endfor %}
       </div>
       <p>© {{ sitio.nombre }} ·
         <a href="{{ page.url | otroIdioma(L) }}" hreflang="{{ OTRO }}" lang="{{ OTRO }}">{{ T.otro_idioma }}</a></p>

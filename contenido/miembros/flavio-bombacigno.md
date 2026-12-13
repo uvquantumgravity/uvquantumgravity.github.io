@@ -1,6 +1,6 @@
 ---
 nombre: "Flavio Bombacigno"
-categoria: postdoc
+categoria: anterior
 cargo: "Postdoctoral Research Associate"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/flavio-bombacigno.jpg"

@@ -1,14 +1,14 @@
 ---
 nombre: "Pau López-Oliver"
-categoria: anterior
-cargo: ""
+categoria: doctorado
+cargo: "PhD student"
 institucion: ""
 foto: ""
-email: ""
+email: "paulo5@alumni.uv.es"
 inspire: ""
-orcid: ""
+orcid: "https://orcid.org/0009-0009-0037-9739"
 scholar: ""
-orden: 24
+orden: 14
 ---
 
 My current research focuses on learning and stuff.

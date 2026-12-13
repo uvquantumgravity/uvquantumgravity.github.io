@@ -1,0 +1,176 @@
+- titulo: "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement"
+  fecha: 2026-12-09
+  autores: "Adrià Delhom, Álvaro Parra-López, Patricia Ribes-Metidieri and Ivan Agullo"
+  url: https://arxiv.org/abs/2612.15457
+  lineas: [relativistic-quantum-information, analogue-gravity]
+- titulo: "Black Holes in Thermal Environments: From Primordial to Supermassive"
+  fecha: 2026-12-02
+  autores: "Dimitrios Kranas, Emmanouil Bougioukoglou and Vincent Vennin"
+  url: https://arxiv.org/abs/2612.03606
+  lineas: [gravitational-waves, cosmology-and-astrophysics]
+- titulo: "Simulating Bianchi-I cosmological creation of entangled photon pairs in an accelerating dielectric waveguide"
+  fecha: 2026-12-02
+  autores: "Adrián del Río and Dimitrios Kranas"
+  url: https://arxiv.org/abs/2612.04499
+  lineas: [quantum-fields-in-curved-spacetimes, relativistic-quantum-information, analogue-gravity]
+- titulo: "Exact stress-tensor fluctuations from conformal symmetry and black hole radiation"
+  fecha: 2026-11-21
+  autores: "José Navarro-Salas, Roberto Balbinot and Alessandro Fabbri"
+  url: https://arxiv.org/abs/2611.29060
+  lineas: [quantum-fields-in-curved-spacetimes, gravitational-waves, modified-gravity]
+- titulo: "A Proposal for Quantum Reference Frames in Quantum Field Theory and their Experimental Exploration"
+  fecha: 2026-11-16
+  autores: "Ivan Agullo and Fabio M. Mele"
+  url: https://arxiv.org/abs/2611.21740
+  lineas: [quantum-fields-in-curved-spacetimes, relativistic-quantum-information, analogue-gravity, supergravity-and-supergeometry]
+- titulo: "Stronger-to-weaker gravity in generalized Brans-Dicke cosmology"
+  fecha: 2026-11-12
+  autores: "Gonzalo J. Olmo et al."
+  url: https://arxiv.org/abs/2611.18784
+  lineas: [cosmology-and-astrophysics]
+- titulo: "Relaxation of Quantum Observables in a 4D Black Hole that forms from Collapse of a Null Shell"
+  fecha: 2026-11-11
+  autores: "Alessandro Fabbri et al."
+  url: https://arxiv.org/abs/2611.15746
+  lineas: [quantum-fields-in-curved-spacetimes, gravitational-waves]
+- titulo: "Thin-Shell Black Bounce"
+  fecha: 2026-09-21
+  autores: "Gonzalo J. Olmo et al."
+  url: https://arxiv.org/abs/2609.25354
+  lineas: [gravitational-waves, cosmology-and-astrophysics]
+- titulo: "Shadows and gravitational perturbations of black bounces"
+  fecha: 2026-09-08
+  autores: "Gonzalo J. Olmo et al."
+  url: https://arxiv.org/abs/2609.09487
+  lineas: [gravitational-waves, cosmology-and-astrophysics]
+- titulo: "Conformally Coupled Scalar-Field Dark Energy"
+  fecha: 2026-09-07
+  autores: "Gonzalo J. Olmo et al."
+  url: https://arxiv.org/abs/2609.07343
+  lineas: [cosmology-and-astrophysics]
+- titulo: "Ad Astra White Paper"
+  fecha: 2026-08-31
+  autores: "Ivan Agullo et al."
+  url: https://arxiv.org/abs/2608.31160
+  lineas: [cosmology-and-astrophysics]
+- titulo: "Asymmetric excitation of left- and right-handed photons for helical observers in a waveguide"
+  fecha: 2026-08-25
+  autores: "Adrián del Río et al."
+  url: https://journals.aps.org/prd/abstract/10.1103/mq48-3qmz
+  lineas: [modified-gravity, analogue-gravity]
+- titulo: "Quantum principal bundles and differential calculus on discrete structures"
+  fecha: 2026-08-24
+  autores: "Giovanni Camilletti et al."
+  url: https://inspirehep.net/literature?q=Quantum%20principal%20bundles%20and%20differential%20calculus%20on%20discrete%20structures
+  lineas: [supergravity-and-supergeometry]
+- titulo: "Causal structure and light-conical singularities in Lorentzian simplicial quantum gravity"
+  fecha: 2026-08-18
+  autores: "José Padua-Argüelles et al."
+  url: https://arxiv.org/abs/2608.18216
+  lineas: [cosmology-and-astrophysics, supergravity-and-supergeometry]
+- titulo: "Black bounce sourced by non-minimal electrodynamics"
+  fecha: 2026-08-08
+  autores: "Gonzalo J. Olmo et al."
+  url: https://arxiv.org/abs/2608.08208
+  lineas: [cosmology-and-astrophysics]
+- titulo: "Light propagation and intensity transport in metric-affine geometry"
+  fecha: 2026-07-28
+  autores: "Gonzalo J. Olmo et al."
+  url: https://arxiv.org/abs/2607.26141
+  lineas: [cosmology-and-astrophysics]
+- titulo: "Sonic black holes with thick horizons in BECs"
+  fecha: 2026-07-13
+  autores: "Daniel Peñalver, Marco De Vito and Alessandro Fabbri"
+  url: https://arxiv.org/abs/2607.11396
+  lineas: [analogue-gravity]
+- titulo: "Black-hole evaporation from semiclassical Einstein equations in 3+1 dimensions"
+  fecha: 2026-07-13
+  autores: "Adrián del Río et al."
+  url: https://arxiv.org/abs/2607.11737
+  lineas: [quantum-fields-in-curved-spacetimes, gravitational-waves]
+- titulo: "Singularity resolution and unitarity in two-dimensional dilaton black holes with negative central charge"
+  fecha: 2026-07-08
+  autores: "Javier Marañón-González and José Navarro-Salas"
+  url: https://arxiv.org/abs/2607.07806
+  lineas: [quantum-fields-in-curved-spacetimes, gravitational-waves, modified-gravity]
+- titulo: "Intrinsic Handedness in O1-O4a Black Hole Mergers"
+  fecha: 2026-06-16
+  autores: "Adrián del Río et al."
+  url: https://arxiv.org/abs/2606.17752
+  lineas: [gravitational-waves]
+- titulo: "Studying quantum gravity via simplicial Lorentzian path integrals"
+  fecha: 2026-06-05
+  autores: "José Padua-Argüelles et al."
+  url: https://inspirehep.net/literature?q=Studying%20quantum%20gravity%20via%20simplicial%20Lorentzian%20path%20integrals
+  lineas: [cosmology-and-astrophysics, supergravity-and-supergeometry]
+- titulo: "Structure of the continuum limit of spin foams"
+  fecha: 2026-03-17
+  autores: "Fabio M. Mele et al."
+  url: https://arxiv.org/abs/2603.16999
+  lineas: [cosmology-and-astrophysics, supergravity-and-supergeometry]
+- titulo: "Spontaneous particle creation by oscillating compact stars"
+  fecha: 2026-02-23
+  autores: "Adrián del Río and Pau López-Oliver"
+  url: https://arxiv.org/abs/2602.20253
+  lineas: [quantum-fields-in-curved-spacetimes, gravitational-waves]
+- titulo: "Representations of D=2 Euclidean and Poincaré groups"
+  fecha: 2026-02-05
+  autores: "Giovanni Camilletti, María A. Lledó and Mariano A. del Olmo"
+  url: https://arxiv.org/abs/2602.05677
+  lineas: [supergravity-and-supergeometry]
+- titulo: "Vacuum-purified Hawking radiation from evaporating black holes: Lessons from moving mirrors"
+  fecha: 2025-12-20
+  autores: "Ivan Agullo, Paula Calizaya and Beatriz Elizaga"
+  url: https://arxiv.org/abs/2512.18354
+  lineas: [relativistic-quantum-information]
+- titulo: "Partner-mode overlap as a symplectic-invariant measure of correlations in Gaussian QFT"
+  fecha: 2025-12-20
+  autores: "Ivan Agullo et al."
+  url: https://arxiv.org/abs/2512.18410
+  lineas: [relativistic-quantum-information, supergravity-and-supergeometry]
+- titulo: "An introduction to nonlinear fiber optics and optical analogues to gravitational phenomena"
+  fecha: 2025-12-17
+  autores: "Dimitrios Kranas et al."
+  url: https://arxiv.org/abs/2512.15695
+  lineas: [analogue-gravity]
+- titulo: "Correlation and Entanglement Partners in Gaussian Systems"
+  fecha: 2025-12-11
+  autores: "Ivan Agullo et al."
+  url: https://arxiv.org/abs/2512.11055
+  lineas: [relativistic-quantum-information, supergravity-and-supergeometry]
+- titulo: "Entanglement and correlations between local observables in de Sitter spacetime"
+  fecha: 2025-11-21
+  autores: "Ivan Agullo et al."
+  url: https://arxiv.org/abs/2511.17382
+  lineas: [relativistic-quantum-information]
+- titulo: "The birth of gravitational particle creation: enduring legacy of Leonard Parker's 1966 thesis"
+  fecha: 2025-11-17
+  autores: "José Navarro-Salas et al."
+  url: https://arxiv.org/abs/2511.13518
+  lineas: [modified-gravity]
+- titulo: "Singularity resolution in backreacted Schwarzschild geometry from 2D matter with negative central charge"
+  fecha: 2025-10-02
+  autores: "Javier Marañón-González, Adrián del Río and José Navarro-Salas"
+  url: https://arxiv.org/abs/2510.02447
+  lineas: [modified-gravity]
+- titulo: "Backreaction equations for 1+1D BEC sonic black holes"
+  fecha: 2025-09-11
+  autores: "Alessandro Fabbri et al."
+  url: https://arxiv.org/abs/2509.09403
+  lineas: [analogue-gravity]
+- titulo: "Quantum backreaction in an analog black hole"
+  fecha: 2025-09-10
+  autores: "Alessandro Fabbri et al."
+  url: https://arxiv.org/abs/2509.08706
+  lineas: [analogue-gravity]
+- titulo: "Photon helicity asymmetry and duality anomaly in rotating waveguides"
+  fecha: 2025-09-01
+  autores: "Adrián del Río"
+  url: https://arxiv.org/abs/2509.01718
+  lineas: [modified-gravity]
+- titulo: "Quantum anomalies and asymmetric particle creation in analogue systems"
+  fecha: 2026
+  fecha_texto: "2026"
+  autores: "Adrián del Río"
+  url: https://doi.org/10.1088/1742-6596/3177/1/012139
+  lineas: [modified-gravity]

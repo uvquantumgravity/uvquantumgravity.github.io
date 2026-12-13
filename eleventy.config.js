@@ -38,8 +38,15 @@ export default function (eleventyConfig) {
   // ── Colecciones ────────────────────────────────────────────────
   // Para cada sección se crea una lista con una entrada por (contenido, idioma):
   // { lang, item (archivo principal), tr (traducción o null), url, slug }
+  const fijadaActiva = (i) => {
+    const hasta = i.data.destacada_hasta;
+    if (!hasta) return false;
+    const fin = new Date(hasta);
+    fin.setUTCHours(23, 59, 59, 999);
+    return fin >= new Date();
+  };
   const ordenar = {
-    noticias: (a, b) => b.date - a.date,
+    noticias: (a, b) => Number(fijadaActiva(b)) - Number(fijadaActiva(a)) || b.date - a.date || (a.data.orden ?? 99) - (b.data.orden ?? 99),
     miembros: (a, b) => (a.data.orden ?? 99) - (b.data.orden ?? 99) || a.data.nombre.localeCompare(b.data.nombre),
     investigacion: (a, b) => (a.data.orden ?? 99) - (b.data.orden ?? 99),
     paginas: () => 0,
@@ -81,6 +88,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("deIdioma", (lista, lang) => lista.filter((e) => e.lang === lang));
   eleventyConfig.addFilter("deCategoria", (lista, cat) => lista.filter((e) => e.item.data.categoria === cat));
   eleventyConfig.addFilter("destacadas", (lista) => lista.filter((e) => e.item.data.destacada));
+  eleventyConfig.addFilter("porLinea", (lista, slug) =>
+    (lista || []).filter((p) => (p.lineas || []).includes(slug))
+      .sort((a, b) => {
+        const time = (value) => value instanceof Date ? value.getTime() : typeof value === "number" ? Date.UTC(value, 0, 1) : new Date(value).getTime();
+        return time(b.fecha) - time(a.fecha);
+      })
+  );
   eleventyConfig.addFilter("excepto", (lista, e) => (e ? lista.filter((x) => x !== e) : lista));
   eleventyConfig.addFilter("primeros", (lista, n) => lista.slice(0, n));
   eleventyConfig.addFilter("buscar", (lista, slug, lang) => lista.find((e) => e.slug === slug && e.lang === lang));

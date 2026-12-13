@@ -9,13 +9,26 @@ eleventyComputed:
 {%- set T = textos[lang] -%}
 {%- set titulo = title -%}{%- set sub = T.noticias_sub -%}
 {% include "titular.njk" %}
+{% set todas = collections.noticias | deIdioma(lang) %}
+{% set destacada = (todas | destacadas)[0] %}
 <section class="contenedor bloque">
+  {% if destacada %}
+  {% set img = destacada | campo("imagen") %}
+  <a class="destacada aparece" href="{{ destacada.url }}">
+    {% if img %}<img{% if destacada.item.data.imagen_completa %} class="destacada__imagen--completa"{% endif %} src="{{ img }}" alt="" loading="lazy">{% endif %}
+    <div>
+      <p class="meta"><time datetime="{{ destacada.item.date.toISOString() }}">{{ destacada.item.date | fecha(lang) }}</time>{% if destacada.item.data.categoria %}<span>{{ T.categoria_paper if destacada.item.data.categoria | lower == "paper" else destacada.item.data.categoria }}</span>{% endif %}</p>
+      <h3>{{ destacada | campo("title") }}</h3>
+      <p>{{ (destacada | campo("resumen")) or (destacada | cuerpo | resumen(220)) }}</p>
+    </div>
+  </a>
+  {% endif %}
   <ol class="lista-noticias">
-    {% for e in collections.noticias | deIdioma(lang) %}
+    {% for e in todas | excepto(destacada) %}
     {% set img = e | campo("imagen") %}
     <li class="aparece">
       <a href="{{ e.url }}">
-        <p class="meta"><time datetime="{{ e.item.date.toISOString() }}">{{ e.item.date | fecha(lang) }}</time>{% if e.item.data.categoria %}<span>{{ e.item.data.categoria }}</span>{% endif %}</p>
+        <p class="meta"><time datetime="{{ e.item.date.toISOString() }}">{{ e.item.date | fecha(lang) }}</time>{% if e.item.data.categoria %}<span>{{ T.categoria_paper if e.item.data.categoria | lower == "paper" else e.item.data.categoria }}</span>{% endif %}</p>
         <div>
           <h2>{{ e | campo("title") }}</h2>
           <p>{{ (e | campo("resumen")) or (e | cuerpo | resumen(200)) }}</p>

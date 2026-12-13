@@ -3,10 +3,10 @@ nombre: "Adrián del Río"
 categoria: permanente
 cargo: "GenT Distinguished Researcher"
 institucion: "Universitat de València - CSIC"
-foto: ""
-email: ""
-inspire: ""
-orcid: ""
+foto: "/imagenes/miembros/adrian-del-rio-vega.png"
+email: "adrian.delrio@ific.uv.es"
+inspire: "https://inspirehep.net/literature?q=a%20Adrian.del.Rio.1"
+orcid: "https://orcid.org/0000-0002-9978-2211"
 orden: 5
 ---
 

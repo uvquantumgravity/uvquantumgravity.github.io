@@ -4,10 +4,10 @@ categoria: doctorado
 cargo: "PhD student"
 institucion: "Universitat de València – IFIC"
 foto: "/imagenes/miembros/gonzalo-gurrea-ysasi.png"
-email: ""
+email: "gongurys@csa.upv.es"
 inspire: ""
 orcid: ""
-orden: 6
+orden: 17
 ---
 
 ## Research activity

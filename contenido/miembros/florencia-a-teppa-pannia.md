@@ -1,6 +1,6 @@
 ---
 nombre: "Florencia A. Teppa Pannia"
-categoria: postdoc
+categoria: anterior
 cargo: "Postdoctoral Researcher"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/florencia-a-teppa-pannia.jpg"

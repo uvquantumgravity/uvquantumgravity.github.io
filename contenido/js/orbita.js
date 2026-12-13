@@ -31,10 +31,10 @@
       if (activa) {
         Ro = Math.min(W / 2 - 130, H * 0.95);           // órbita de los nombres
         R = Ro * 0.72;                                  // borde del embudo
-        cx = W / 2; cy = H * 0.3;
+        cx = W / 2; cy = H * 0.38;
       } else {
         R = Math.min(W * 0.4, 140); Ro = R;
-        cx = W / 2; cy = H * 0.3;
+        cx = W / 2; cy = H * 0.38;
       }
       prof = R * 0.88;                                  // profundidad del embudo
       for (const li of items) li.style.transform = "";

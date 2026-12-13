@@ -1,6 +1,6 @@
 ---
 nombre: "Adailton Azevedo Araujo"
-categoria: postdoc
+categoria: anterior
 cargo: ""
 institucion: "Universitat de València – IFIC"
 foto: "/imagenes/miembros/adailton-azevedo-araujo.jpg"

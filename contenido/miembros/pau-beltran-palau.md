@@ -1,6 +1,6 @@
 ---
 nombre: "Pau Beltrán Palau"
-categoria: doctorado
+categoria: anterior
 cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: ""

@@ -12,9 +12,9 @@ eleventyComputed:
 <div class="contenedor bloque">
   {% for clave, nombreCategoria in sitio.categorias %}
     {% set gente = collections.miembros | deIdioma(lang) | deCategoria(clave) %}
-    {% if gente.length %}
+    {% if gente.length or clave == "visitante" %}
     <section class="grupo-personas">
-      <h2 class="seccion-titulo seccion-titulo--medio aparece">{{ nombreCategoria | t(lang) }}</h2>
+      <h2 class="seccion-titulo seccion-titulo--medio grupo-personas__titulo aparece">{{ nombreCategoria | t(lang) }}</h2>
       <ul class="personas">
         {% for e in gente %}
         {% set d = e.item.data %}

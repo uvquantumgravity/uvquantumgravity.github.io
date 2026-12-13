@@ -17,11 +17,16 @@ descripcion:
 # "intro" es el párrafo que se ve justo debajo, al hacer scroll.
 portada:
   intro:
-    en: We study the classical and quantum aspects of gravitation, from the early universe to the laboratory.
-    es: Estudiamos los aspectos clásicos y cuánticos de la gravitación, desde el universo primitivo hasta el laboratorio.
+    en: We explore gravity and quantum theory across curved spacetime, black holes, gravitational waves and the early universe, alongside the mathematical structures and laboratory analogues that help us understand them.
+    es: Exploramos la gravedad y la teoría cuántica en el espacio-tiempo curvo, los agujeros negros, las ondas gravitacionales y el universo temprano, junto con las estructuras matemáticas y los sistemas análogos de laboratorio que nos ayudan a comprenderlos.
 
 # Logos de las instituciones (portada y pie de página). "alto" = altura en píxeles.
 logos:
+  - nombre: Generalitat Valenciana
+    clase: logo-gva
+    imagen: /imagenes/instituciones/generalitat-valenciana-white.svg
+    enlace: https://www.gva.es/
+    alto: 46
   - nombre: Universitat de València
     imagen: /imagenes/instituciones/uv.svg
     enlace: https://www.uv.es/
@@ -37,13 +42,13 @@ logos:
 menu:
   - texto: { en: Home, es: Inicio }
     enlace: /
-  - texto: { en: About us, es: Sobre nosotros }
+  - texto: { en: About us, es: Sobre el equipo }
     enlace: /about/
   - texto: { en: Research, es: Investigación }
     enlace: /research/
   - texto: { en: News, es: Noticias }
     enlace: /news/
-  - texto: { en: Members, es: Miembros }
+  - texto: { en: Members, es: Equipo }
     enlace: /members/
   - texto: { en: Contact, es: Contacto }
     enlace: /contact/
@@ -78,7 +83,8 @@ instituciones:
 # En la ficha de cada persona, "categoria" debe ser una de las claves de la izquierda.
 categorias:
   permanente: { en: Permanent staff, es: Personal permanente }
+  postdoc: { en: Postdoctoral researchers, es: Personal posdoctoral }
   doctorado: { en: PhD students, es: Personal en formación (doctorado) }
-  postdoc: { en: Postdocs and visitors, es: Postdocs y visitantes }
-  externo: { en: Members from other institutions, es: Miembros de otras instituciones }
-  anterior: { en: Former members, es: Miembros anteriores }
+  visitante: { en: Visitors, es: Visitantes }
+  externo: { en: Members from other institutions, es: Personas de otras instituciones }
+  anterior: { en: Former members, es: Personas que formaron parte del grupo }

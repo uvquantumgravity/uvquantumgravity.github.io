@@ -15,5 +15,19 @@ eleventyComputed:
   {% include "aviso-traduccion.njk" %}
   {% if img %}<img class="imagen-principal" src="{{ img }}" alt="">{% endif %}
   {{ e | cuerpo | safe }}
+  {% set papers = publicaciones | porLinea(e.slug) | primeros(7) %}
+  {% if papers.length %}
+  <section class="publicaciones-linea" aria-labelledby="publicaciones-titulo">
+    <h2 id="publicaciones-titulo">{{ T.publicaciones_linea }}</h2>
+    <ol>
+      {% for paper in papers %}
+      <li>
+        <a href="{{ paper.url }}" target="_blank" rel="noopener">{{ paper.titulo }}</a>
+        <span>{{ paper.autores }} · {{ paper.fecha_texto or (paper.fecha | fecha(e.lang)) }}</span>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
   <p class="volver"><a class="enlace-flecha enlace-flecha--atras" href="/research/">{{ T.volver_lineas }}</a></p>
 </article>

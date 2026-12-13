@@ -14,7 +14,10 @@ en:
   miembros: Members
   miembros_sub: The people who make up UV-QG.
   investigacion: Research
-  investigacion_sub: Classical and quantum aspects of gravitation.
+  investigacion_intro: We study quantum fields in curved spacetime, relativistic quantum information and classical symmetries at the quantum level. Our research also explores analogue gravity, black holes, gravitational waves, quantum-gravity phenomenology and the mathematical foundations of quantum field theory.
+  publicaciones_grupo: Browse all group publications on INSPIRE
+  publicaciones_linea: Recent publications in this research line
+  categoria_paper: Paper
   volver_noticias: All news
   volver_miembros: All members
   volver_lineas: All research lines
@@ -31,7 +34,7 @@ en:
 es:
   idioma: Español
   otro_idioma: English
-  conocenos: Conócenos
+  conocenos: Conoce al equipo
   nuestra_investigacion: Nuestra investigación
   destacado: Destacado
   lineas: Líneas de investigación
@@ -40,12 +43,15 @@ es:
   saber_mas: Saber más
   leer_mas: Leer más
   noticias_sub: Workshops, seminarios, artículos y novedades del grupo.
-  miembros: Miembros
-  miembros_sub: Las personas que forman UV-QG.
+  miembros: Equipo
+  miembros_sub: Las personas que forman parte de UV-QG.
   investigacion: Investigación
-  investigacion_sub: Aspectos clásicos y cuánticos de la gravitación.
+  investigacion_intro: Estudiamos campos cuánticos en espacio-tiempo curvo, información cuántica relativista y simetrías clásicas a nivel cuántico. También investigamos la gravedad análoga, los agujeros negros, las ondas gravitacionales, la fenomenología de la gravedad cuántica y los fundamentos matemáticos de la teoría cuántica de campos.
+  publicaciones_grupo: Consultar todas las publicaciones del grupo en INSPIRE
+  publicaciones_linea: Publicaciones recientes de esta línea
+  categoria_paper: Artículo
   volver_noticias: Todas las noticias
-  volver_miembros: Todos los miembros
+  volver_miembros: Volver al equipo
   volver_lineas: Todas las líneas de investigación
   contacto: Contacto
   siguenos: Síguenos
@@ -54,6 +60,6 @@ es:
   sin_traduccion: "Este contenido todavía no está traducido al español."
   menu: Menú
   saltar: Saltar al contenido
-  sobre: Sobre el grupo
+  sobre: Sobre el equipo
   ver_mas: Más
-  todos_miembros: Todos los miembros
+  todos_miembros: Ver el equipo

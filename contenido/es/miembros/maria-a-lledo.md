@@ -1,11 +1,11 @@
 ---
-cargo: "Profesora Titular"
+cargo: "Profesora"
 ---
 
 Investigo en la frontera entre la Física y las Matemáticas. Me interesa especialmente (aunque no exclusivamente) todo lo relacionado con la supersimetría.
 
 ## Actividad investigadora
-Actualmente soy Profesora Titular del Departament de Física Teòrica, Universitat de València. Hice mi doctorado en la Universidad Simón Bolívar (Venezuela) sobre teorías de cuerdas bosónicas. Luego hice post-doctorados en la University of California, Los Angeles (EEUU) y en el Politecnico di Torino - INFN (Italia).
+Actualmente soy Profesora del Departament de Física Teòrica, Universitat de València. Hice mi doctorado en la Universidad Simón Bolívar (Venezuela) sobre teorías de cuerdas bosónicas. Luego hice post-doctorados en la University of California, Los Angeles (EEUU) y en el Politecnico di Torino - INFN (Italia).
 
 Investigo en la frontera entre la Física y las Matemáticas. Me interesa especialmente (aunque no exclusivamente) todo lo relacionado con la supersimetría. La supersimetría es una simetría que relaciona bosones con fermiones. A parte de las propiedades curativas de las teorías supersimétricas sobre los problemas que aquejan a las teorías de campos, hay una cuestión fundamental que es el mayor motivo de mi interés por la supersimetría. En el Universo existen partículas bosónicas y fermiónicas. Esto se traduce en la existencia de un super espacio que tiene coordenadas pares (bosónicas) y coordenadas impares (fermiónicas). Estas coordenadas describen una supervariedad, y en una supervariedad las transformaciones de coordenadas mezclan de manera natural ambos tipos de variables. Tendría que haber una regla de selección muy fuerte para que las transformaciones estuvieran limitadas a coordenadas pares con coordenadas pares e impares con impares. Así pues, si bien no se ha comprobado experimentalmente ninguna teoría supersimétrica tampoco se ha encontrado razón alguna para esta regla de selección que prohibiría la mezcla de coordenadas bosónicas y fermiónicas.
 

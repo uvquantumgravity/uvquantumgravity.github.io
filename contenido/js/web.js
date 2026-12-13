@@ -41,4 +41,22 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") check.checked = false; });
     check.addEventListener("change", () => raiz.classList.toggle("menu-abierto", check.checked));
   }
+
+  // Formulario estático: prepara un correo en la aplicación configurada por quien lo visita.
+  document.querySelectorAll(".contacto-formulario").forEach((form) => {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const datos = new FormData(form);
+      const asunto = String(datos.get("subject") || "").trim();
+      const cuerpo = [
+        `Name: ${String(datos.get("name") || "").trim()}`,
+        `E-mail: ${String(datos.get("email") || "").trim()}`,
+        "",
+        String(datos.get("message") || "").trim(),
+      ].join("\n");
+      const destino = form.dataset.recipient;
+      window.location.href = `mailto:${destino}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
+    });
+  });
 })();

@@ -1,15 +1,15 @@
 ---
-nombre: "Pablo Blasco"
+nombre: "Pablo Blasco-Gil"
 categoria: doctorado
 cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/pablo-blasco.jpg"
-email: ""
+email: "pablo.a.blasco@uv.es"
 inspire: ""
-orcid: ""
+orcid: "https://orcid.org/0009-0008-2447-1962"
 scholar: ""
 web: ""
-orden: 13
+orden: 11
 ---
 
 My research explores quantum aspects of gravitation, with a particular focus on quantum field theory in curved spacetime, black holes and semiclassical compact stars.

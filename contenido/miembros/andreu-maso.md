@@ -1,6 +1,6 @@
 ---
 nombre: "Andreu S. Masó Ferrando"
-categoria: doctorado
+categoria: anterior
 cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/andreu-maso.jpg"

@@ -7,8 +7,14 @@ eleventyComputed:
   title: "{{ textos[lang].investigacion }}"
 ---
 {%- set T = textos[lang] -%}
-{%- set titulo = title -%}{%- set sub = T.investigacion_sub -%}
+{%- set titulo = title -%}
 {% include "titular.njk" %}
+<section class="research-intro">
+  <div class="contenedor">
+    <p class="research-intro__texto">{{ T.investigacion_intro }}</p>
+    <p class="research-intro__enlace"><a class="enlace-flecha" href="https://inspirehep.net/literature?sort=mostrecent&amp;size=10&amp;page=1&amp;q=a%20I.Agullo.1%20or%20a%20Adrian.del.Rio.1%20or%20a%20Alessandro.Fabbri.1%20or%20a%20M.A.Lledo.1%20or%20a%20J.Navarro.Salas.1%20or%20a%20G.J.Olmo.1%20or%20a%20Dimitrios.Kranas.1%20or%20a%20Fabio.M.Mele.1%20or%20a%20Jose.Padua.Arguelles.1%20or%20a%20M.A.De.Vito.2%20or%20a%20G.Camilletti.1%20or%20a%20P.LopezOliver.1%20or%20a%20Francisco.Javier.Maranon.Gonzalez.1%20or%20a%20Daniel.Penalver.Mares.1" target="_blank" rel="noopener">{{ T.publicaciones_grupo }}</a></p>
+  </div>
+</section>
 <section class="bloque-oscuro bloque-oscuro--pegado">
   {% include "orbita.njk" %}
 </section>

@@ -1,10 +1,10 @@
 ---
 nombre: "Azmat Rustam"
-categoria: doctorado
+categoria: anterior
 cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/azmat-rustam.jpg"
-email: "azrus@alumni.uv.es"
+email: "azmatrustam3@gmail.com"
 inspire: "https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=a%20rustam%2C%20azmat&ui-citation-summary=true"
 orcid: "https://orcid.org/0000-0003-2208-0462"
 scholar: "https://scholar.google.com/citations?user=Tyw5DBkAAAAJ&hl=en&oi=ao"

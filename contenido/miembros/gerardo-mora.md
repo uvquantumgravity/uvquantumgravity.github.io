@@ -1,6 +1,6 @@
 ---
 nombre: "Gerardo Mora Pérez"
-categoria: doctorado
+categoria: anterior
 cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/gerardo-mora.jpg"

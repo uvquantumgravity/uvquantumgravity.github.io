@@ -1,6 +1,6 @@
 ---
 nombre: "Sergi Nadal Gisbert"
-categoria: doctorado
+categoria: anterior
 cargo: "PhD student"
 institucion: "Universitat de València - CSIC"
 foto: "/imagenes/miembros/sergi-nadal.jpg"

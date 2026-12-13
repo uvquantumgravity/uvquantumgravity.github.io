@@ -1,5 +1,5 @@
 ---
-title: "Sobre nosotros"
+title: "Sobre el equipo"
 subtitulo: "Nuestro proyecto"
 ---
 

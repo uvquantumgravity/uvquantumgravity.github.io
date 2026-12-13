@@ -1,11 +1,11 @@
 ---
-cargo: "Profesor Titular"
+cargo: "Profesor"
 ---
 
 Mi actividad investigadora se centra en el estudio de Física más allá de los límites de la Relatividad General, tanto en sus aspectos clásicos como cuánticos y en regímenes en los que se esperan nuevos fenómenos.
 
 ## Actividad investigadora
-Actualmente soy Profesor Titular en el [Departamento de Física Teórica](https://www.uv.es/fisteo) de la Universitat de Valencia, que junto con el [IFIC](https://webific.ific.uv.es/web/) constituye un centro mixto de la UV y el CSIC. En esta universidad también realicé mis estudios de Licenciatura (1996-2001) y Doctorado (2001-2005). Mi tesis, dirigida por José Navarro Salas, trató sobre agujeros negros, correlaciones cuánticas y cosmología. A partir de ahí, realicé varias estancias postdoctorales:
+Actualmente soy Profesor en el [Departamento de Física Teórica](https://www.uv.es/fisteo) de la Universitat de Valencia, que junto con el [IFIC](https://webific.ific.uv.es/web/) constituye un centro mixto de la UV y el CSIC. En esta universidad también realicé mis estudios de Licenciatura (1996-2001) y Doctorado (2001-2005). Mi tesis, dirigida por José Navarro Salas, trató sobre agujeros negros, correlaciones cuánticas y cosmología. A partir de ahí, realicé varias estancias postdoctorales:
 
 - University of Wisconsin-Milwaukee (Milwaukee, USA) entre 2005-2007.
 - Perimeter Institute for Theoretical Physics (Waterloo, Canadá) entre 2007-2008.
