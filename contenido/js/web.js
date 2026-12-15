@@ -6,19 +6,35 @@
   const portada = document.querySelector(".portada");
   const reducido = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // Cabecera: mira qué hay justo debajo y, si es claro, pone .cabecera--clara
+  // (cápsulas de cristal oscuro); sobre zonas oscuras el cristal es claro.
+  function fondoOscuro(x, y) {
+    for (const el of document.elementsFromPoint(x, y)) {
+      if (cabecera.contains(el)) continue;
+      for (let n = el; n && n !== raiz; n = n.parentElement) {
+        const c = getComputedStyle(n).backgroundColor.match(/[\d.]+/g);
+        if (c && (c[3] === undefined || +c[3] > 0.5)) return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2] < 128;
+      }
+      return false;
+    }
+    return false;
+  }
+
   let pendiente = false;
   function alDesplazar() {
     pendiente = false;
     const y = window.scrollY;
-    cabecera?.classList.toggle("cabecera--solida", y > 40);
+    if (cabecera) {
+      cabecera.classList.toggle("cabecera--clara", !fondoOscuro(window.innerWidth / 2, cabecera.offsetHeight / 2));
+    }
     if (portada && !reducido) {
       const d = Math.min(1, y / portada.offsetHeight);
       portada.style.setProperty("--d", d.toFixed(3));
     }
   }
-  window.addEventListener("scroll", () => {
-    if (!pendiente) { pendiente = true; requestAnimationFrame(alDesplazar); }
-  }, { passive: true });
+  const pedir = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(alDesplazar); } };
+  window.addEventListener("scroll", pedir, { passive: true });
+  window.addEventListener("resize", pedir);
   alDesplazar();
 
   // Bloques que aparecen al entrar en pantalla

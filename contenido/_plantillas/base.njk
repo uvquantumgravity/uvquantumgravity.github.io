@@ -1,7 +1,7 @@
 {%- set L = lang or "en" -%}
 {%- set T = textos[L] -%}
 {%- set OTRO = "en" if L == "es" else "es" -%}
-{#- Páginas interiores: barra superior oscura y fija -#}
+{#- Páginas interiores: el contenido empieza bajo la cabecera fija -#}
 {%- set interior = page.url != "/" and page.url != "/es/" -%}
 <!doctype html>
 <html lang="{{ L }}">
@@ -24,10 +24,11 @@
 </head>
 <body{% if interior %} class="interior"{% endif %}>
   <a class="saltar" href="#contenido">{{ T.saltar }}</a>
-  <header class="cabecera{% if interior %} cabecera--barra{% endif %}">
+  <header class="cabecera{% if interior %} cabecera--clara{% endif %}">
     <div class="cabecera__fila">
       <a class="marca" href="/" aria-label="{{ sitio.nombre }}">
-        <img src="/imagenes/logo.png" alt="{{ sitio.nombre }}" width="193" height="85">
+        <img class="marca__claro" src="/imagenes/logo.png" alt="{{ sitio.nombre }}" width="193" height="85">
+        <img class="marca__oscuro" src="/imagenes/logo-oscuro.png" alt="" width="193" height="85">
       </a>
       <input type="checkbox" id="abrir-menu" class="menu-check">
       <label for="abrir-menu" class="menu-boton" aria-label="{{ T.menu }}"><span></span><span></span></label>

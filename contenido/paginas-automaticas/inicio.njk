@@ -7,9 +7,12 @@ layout: base.njk
 {%- set T = textos[lang] -%}
 <section class="portada" data-espaciotiempo="portada">
   <div class="portada__velo" aria-hidden="true"></div>
-  <img class="portada__emblema" src="/imagenes/logo-emblema.png" alt="" aria-hidden="true">
   <div class="portada__contenido">
-    <h1 class="portada__titulo">{{ sitio.nombre }}</h1>
+    {%- set partes = sitio.nombre.split("-") %}
+    <h1 class="portada__titulo" aria-label="{{ sitio.nombre }}">
+      <img class="portada__emblema" src="/imagenes/logo-emblema.png" alt="" width="193" height="85">
+      <span aria-hidden="true">{{ partes[0] }}</span><span aria-hidden="true">{{ partes[1] }}</span>
+    </h1>
     <p class="portada__lema">{{ sitio.lema | t(lang) }}</p>
     <div class="logos logos--portada">
       {% for l in sitio.logos %}<a{% if l.clase %} class="{{ l.clase }}"{% endif %} href="{{ l.enlace }}" target="_blank" rel="noopener"><img{% if l.clase %} class="{{ l.clase }}"{% endif %} src="{{ l.imagen }}" alt="{{ l.nombre }}" style="--alto: {{ l.alto or 40 }}px"></a>{% endfor %}
